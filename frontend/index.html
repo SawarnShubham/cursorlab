@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CursorLab • Upload</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>CursorLab</h1>
+    <nav>
+      <a href="index.html" class="active">Upload</a>
+      <a href="records.html">Records</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>JSON Bulk Upload</h2>
+      <textarea id="jsonInput" placeholder='Paste JSON array here'></textarea>
+      <button onclick="uploadJSON()">Upload JSON</button>
+    </section>
+
+    <section class="card">
+      <h2>CSV Bulk Upload</h2>
+      <input type="file" id="csvFile" accept=".csv" />
+      <button onclick="uploadCSV()">Upload CSV</button>
+    </section>
+
+    <p id="status" class="status"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

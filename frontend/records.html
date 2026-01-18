@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CursorLab • Records</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">CursorLab</div>
+    <nav>
+      <a href="index.html">Upload</a>
+      <a href="records.html" class="active">Records</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card glass">
+      <div class="card-header">
+        <h2>📜 Records</h2>
+        <span class="subtext">Infinite scroll • Cursor based</span>
+      </div>
+
+      <div class="table-wrapper">
+        <table id="recordsTable">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Title</th>
+              <th>Description</th>
+              <th>Price</th>
+              <th>Category</th>
+              <th>Sub Category</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <p id="loading" class="loading">⏳ Loading more…</p>
+      <p id="end" class="end">🎉 You’ve reached the end</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

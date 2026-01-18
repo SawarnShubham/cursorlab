@@ -1,0 +1,1001 @@
+id,title,desc,price,category,sub_category,created_at
+1,Spicy Chicken Wings,"Wide range of flavored wings, perfect for parties or casual snacking.",9.99,Food - Meat,Poultry,2022-10-02 20:04:07
+2,Wireless Game Controller,Ergonomic wireless controller for gaming consoles.,39.99,Gaming,Gaming Accessories,2022-09-27 03:13:14
+3,Handmade Leather Wallet,High-quality leather wallet with multiple compartments.,49.99,Accessories,Wallets,2022-03-22 07:08:11
+4,Organic Coconut Yogurt,Dairy-free yogurt made from coconut milk.,4.49,Food - Dairy,Dairy Alternatives,2022-05-06 00:23:51
+5,Chia Seeds,"Nutty flavored chia seeds, packed with nutrients.",6.99,Food - Grains,Superfoods,2024-11-30 20:20:12
+6,Halloween Decoration Set,Fun decorations for Halloween to set a spooky atmosphere.,29.99,Home,Seasonal Home Decor,2024-07-08 22:30:10
+7,Silicone Baking Mat Set,Non-stick and reusable mats for easy baking.,24.99,Kitchen,Baking Accessories,2022-08-05 19:42:40
+8,Wrap Front Midi Skirt,"Elegant midi skirt with a wrap design, great for both formal and casual events.",44.99,Clothing - Bottoms,Bottoms,2023-03-05 22:29:05
+9,Travel Organizer,Compact travel organizer for accessories and toiletries.,22.99,Travel,Travel Accessories,2024-05-17 00:59:15
+10,Floral Summer Dress,Light and breezy dress perfect for summer outings with a vibrant floral pattern.,39.99,Clothing - Dresses,Casual Dresses,2023-11-14 01:57:44
+11,Apple Juice,"Refreshing apple juice, 100% juice with no added sugar.",3.29,Food - Beverages,Juice,2022-02-24 19:13:54
+12,Vegan Taco Seasoning,Spice blend for creating flavorful vegan taco filling.,2.49,Food - Spices,Plant-Based Seasonings,2022-05-05 17:44:49
+13,Whole Roasted Chicken,"Seasoned and roasted to perfection, ready to eat.",9.99,Food - Meats,Poultry,2022-01-03 07:01:50
+14,Maple Cinnamon Almonds,Roasted almonds coated in a sweet maple and cinnamon mixture.,4.29,Food - Nuts,Flavored Nuts,2024-02-21 04:35:46
+15,Miso Dressing,Flavorful dressing made with miso paste,3.49,Food - Dressings,Dressings,2024-03-01 05:26:18
+16,Portable Pet Bathing Tool,Handheld sprayer designed for washing pets easily.,29.99,Pets,Grooming Supplies,2024-07-17 13:06:25
+17,Electronic Drum Kit,Compact electronic drum kit for musicians of all levels.,359.99,Music,Instruments,2022-02-24 07:27:30
+18,Personal Blender with Travel Cup,Blender for smoothies with a portable cup.,39.99,Kitchen,Small Appliances,2024-01-17 01:54:29
+19,Wireless Charging Station,Charge multiple devices with this sleek charging station.,39.99,Electronics,Mobile Accessories,2024-04-25 14:41:41
+20,Spiced Pumpkin Soup,"A creamy pumpkin soup with a blend of warm spices, ready to heat and serve.",3.99,Food - Canned Soups,Soups,2022-05-13 11:32:01
+21,Dog Training Clicker,Training tool for reinforcing commands and behavior in dogs.,5.99,Pets,Training Supplies,2022-12-09 15:58:16
+22,Cat Tree,Multi-level cat tree for climbing and scratching.,99.99,Pets,Cat Furniture,2023-11-13 05:34:48
+23,Dog Training Whistle,High-frequency whistle for training your dog effectively.,8.99,Pets,Training Supplies,2023-06-08 06:35:26
+24,Canned Black Beans,"Delicious and hearty black beans, great for soups or salads.",1.29,Food - Canned Goods,Canned Legumes,2023-08-11 22:22:39
+25,Two-Tone Windbreaker,"Stylish two-tone windbreaker, perfect for active days.",59.99,Clothing - Outerwear,Jackets,2022-07-28 02:50:29
+26,Samoas Cookie Mix,Baking mix to create your favorite Samoa-style cookies at home.,5.59,Food - Baking,Mixes,2023-02-07 15:36:05
+27,Beef Stroganoff Meal Kit,Complete meal kit with everything needed to make beef stroganoff in under 30 minutes.,12.99,Food - Frozen Meals,Frozen Dinner Kits,2022-07-15 10:05:40
+28,Garlic and Herb Rub,A seasoning blend of garlic and herbs to enhance any dish.,2.29,Food - Spices,Herb Blends,2022-01-19 18:49:09
+29,Wireless Earbuds,True wireless earbuds with touch control.,69.99,Audio,Earbuds,2022-12-02 12:35:46
+30,A-Line Skirt,"Classic A-line skirt that flatters every figure, perfect for work or play.",35.99,Clothing - Bottoms,Bottoms,2023-05-12 18:01:52
+31,Chewy Granola Bars,Oats and honey bars with a chewy texture and nutty flavor.,3.49,Food - Snacks,Healthy Snacks,2024-10-27 12:55:02
+32,Salsa,"Fresh and zesty salsa, perfect for nachos.",3.49,Food - Condiments,Salsas & Dips,2024-09-14 06:19:16
+33,Nature Explorer Lens Kit,Magical lens kit for kids to explore the outdoors.,19.99,Toys,Outdoor Play Toys,2023-05-11 19:47:29
+34,Italian Sausage Links,Savory sausage links seasoned with Italian spices.,5.99,Food - Meat & Poultry,Meat Products,2024-09-14 20:30:03
+35,Cinnamon Raisin Bagels,Soft bagels flavored with cinnamon and raisins.,4.19,Food - Bakery,Bagels,2023-03-07 10:57:33
+36,Tea Set with Infuser,Elegant tea set that includes an infuser for brewing.,34.99,Kitchen,Coffee Equipment,2022-05-18 20:04:53
+37,Oven-Baked Cheese Crisps,Crispy cheese snacks that melt in your mouth.,3.99,Food - Snacks,Savory Snacks,2023-06-29 09:16:35
+38,Board Game,Strategic board game for family game nights.,34.99,Toys,Tabletop Games,2024-08-27 05:17:49
+39,Smartphone Tripod with Bluetooth Remote,Tripod with wireless remote for effortless photo-taking.,29.99,Photography,Smartphone Accessories,2024-03-19 06:26:11
+40,Pumpkin Spice Coffee,"Coffee blend infused with pumpkin spice, perfect for fall.",7.99,Food - Beverages,Coffee,2022-07-12 03:12:52
+41,Lemon Herb Grilled Chicken,Tender grilled chicken marinated in lemon herbs.,9.99,Food - Meat,Marinated Poultry,2024-11-21 20:30:47
+42,Teriyaki Beef Jerky,Savory and chewy beef jerky with teriyaki flavor.,5.49,Food - Snacks,Meat Snacks,2023-01-01 06:40:27
+43,Pizza Stone,Ceramic pizza stone for homemade pizzas.,29.99,Kitchen,Baking Accessories,2023-02-06 08:34:13
+44,Chocolate Protein Powder,Rich chocolate protein powder for smoothies and baking.,24.99,Food - Supplements,Supplements,2023-12-26 14:21:29
+45,Ethically-Sourced Coffee Beans,Freshly roasted coffee beans with rich flavor.,9.99,Food - Beverages,Coffee,2023-11-26 05:24:49
+46,Strawberry Fruit Spread,Natural fruit spread bursting with real strawberry flavor.,3.59,Food - Jams & Jellies,Spreads,2023-10-02 10:09:25
+47,Digital Kitchen Timer,Easy-to-read digital kitchen timer with alarms.,14.99,Kitchen,Cooking Tools & Utensils,2024-09-01 09:51:40
+48,Outdoor Mosquito Repellent Lantern,Lantern that repels mosquitoes while providing light.,34.99,Outdoor,Garden Supplies,2024-11-19 18:30:38
+49,Peanut Butter Chocolate Clusters,Delicious clusters of peanuts and chocolate for a sweet treat.,2.99,Food - Desserts,Chocolate Desserts,2022-05-11 23:41:47
+50,Classic White T-Shirt,A timeless wardrobe staple crafted from soft cotton with a perfect fit.,19.99,Clothing - Tops,T-Shirts,2024-06-06 02:15:50
+51,Ice Cream Maker,Homemade ice cream maker for delicious desserts.,79.99,Kitchen,Small Appliances,2023-02-05 20:38:20
+52,Lemon Lime Sparkling Water,Refreshing sparkling water with lemon and lime flavor,1.99,Food - Beverages,Sparkling Beverages,2024-12-16 11:59:06
+53,Personalized Keychain,Custom keychain with engraved text.,10.99,Accessories,Custom Accessories,2024-01-13 18:13:30
+54,Adjustable Pet Feeder,Convenient feeder that adjusts to your pet's height.,39.99,Pets,Pet Feeding Supplies,2022-09-28 22:41:34
+55,Blender Bottle,Portable mixer bottle for smoothies and protein shakes.,12.99,Fitness,Hydration Gear,2022-03-30 21:08:12
+56,Smart LED Desk Lamp,Adjustable lamp with multiple brightness levels and colors.,39.99,Office,Lighting,2023-10-06 11:04:22
+57,Honey Sesame Cashews,Roasted cashews coated in honey and sesame seeds for a sweet treat.,4.49,Food - Snacks,Dried Fruits,2023-06-26 02:08:02
+58,Avocado Oil,"A healthy oil extracted from avocados, ideal for frying and salads.",8.49,Food - Oils,Oils,2023-12-27 06:13:47
+59,Carrot Sticks,"Freshly cut carrot sticks, perfect for snacking.",2.49,Food - Produce,Vegetable Snacks,2024-03-02 13:36:49
+60,Organic Coconut Oil,"Cold-pressed coconut oil, perfect for cooking, baking, or skin care.",8.99,Food - Oils,Oils,2024-03-15 19:04:31
+61,Beef Tacos,"Pre-seasoned beef mix for delicious tacos, just heat and serve.",5.49,Food - Meat,Prepared Meals,2023-04-05 18:42:22
+62,Kitchen Knife Sharpening System,Professional sharpening system for kitchen knives.,39.99,Kitchen,Kitchen Gadgets,2022-01-03 19:10:39
+63,Travel Sewing Kit,Compact sewing kit for travel emergencies.,12.99,Travel,Travel Accessories,2024-11-25 04:07:10
+64,Crispy Kale Chips,"Baked kale chips seasoned for a healthy, crunchy snack.",2.99,Food - Snacks,Healthy Snacks,2024-03-08 15:00:53
+65,Smart Light Switch,Control lights remotely with this smart switch.,29.99,Smart Home,Smart Lighting,2023-08-19 09:35:47
+66,Almond Flour Pancake Mix,Gluten-free pancake mix made with almond flour.,5.99,Food - Baking,Mixes,2024-08-01 22:18:56
+67,Fitness Resistance Bands Kit,Set with various resistance bands for workouts.,29.99,Fitness,Strength Training Equipment,2023-12-08 22:02:35
+68,Pet Camera with Treat Dispenser,Monitor and interact with your pet remotely with this camera.,149.99,Pets,Pet Technology,2023-01-17 18:12:45
+69,Tomato Basil Soup,"A classic soup combining tomatoes and basil, great with grilled cheese sandwiches.",3.49,Food - Canned Goods,Soups & Broths,2024-11-04 04:41:52
+70,Blueberry Muffin Mix,Make delightful blueberry muffins at home with this easy mix.,4.29,Food - Baking,Mixes,2022-09-22 18:44:14
+71,Outdoor Fire Pit,Portable fire pit for backyard gatherings.,149.99,Outdoor,Outdoor Accessories,2022-12-26 05:54:06
+72,Sweet Pea Hummus,Creamy hummus made with sweet peas and tahini.,4.29,Food - Dips,Vegetable Dips,2022-08-21 13:31:29
+73,Portable Solar Phone Charger,Eco-friendly charger that uses solar energy for powering devices.,29.99,Electronics,Solar Power Accessories,2023-01-16 22:10:30
+74,Fettuccine Alfredo Dinner Kit,Easy meal kit for creamy fettuccine Alfredo.,5.49,Food - Prepared Meals,Meal Kits - Pasta,2024-09-08 21:10:27
+75,Personal Safety Alarm,Compact alarm for personal safety and security.,12.99,Safety,Self-Defense Tools,2024-11-23 01:22:28
+76,Natural Fruit Snacks,"Healthy fruit snacks, made with real fruit.",3.99,Food - Snacks,Healthy Snacks,2024-10-21 18:20:45
+77,Vegetable Potstickers,"Delicious vegetable dumplings, perfect for steaming or frying.",5.99,Food - Frozen Food,Frozen Meals,2023-09-05 15:29:03
+78,Cushion Covers,Set of decorative cushion covers for home decor.,35,Home,Decorative Wall Art & Accessories,2024-05-29 17:37:12
+79,Cranberry Almond Cookies,Delicious cookies with cranberries and almonds in every bite.,4.29,Food - Bakery,Cookies,2023-12-14 00:20:29
+80,Men's Waterproof Hiking Boots,Durable boots designed for outdoor hiking and activities.,89.99,Footwear,Outdoor Footwear,2022-04-13 18:43:16
+81,Faux Fur Throw Blanket,Cozy faux fur blanket to add warmth and style to your home.,39.99,Home,Bedding & Linens,2022-05-01 22:25:20
+82,Organic Green Lentils,"Nutty flavored lentils, perfect for soups and salads.",3.99,Food - Grocery,Legumes,2024-12-03 03:19:07
+83,Potato Wedge Seasoning,Seasoning mix for making crispy and flavorful potato wedges.,2.49,Food - Condiments,Seasoning Blends,2023-05-12 14:26:16
+84,Fitness Balance Ball,Stability ball for Pilates and yoga workouts.,24.99,Fitness,Fitness Equipment,2022-06-21 08:01:50
+85,Handmade Soap Making Kit,Complete kit for crafting your own scented soaps.,34.99,Crafts,Candle & Soap Making Supplies,2024-05-29 09:34:22
+86,Oven-Baked Parmesan Zucchini,"Frozen zucchini slices coated in parmesan cheese, perfect for baking or frying.",4.99,Food - Frozen Vegetables,Frozen Veggie Snacks,2023-01-30 17:38:58
+87,Outdoor Camping Lantern,Rechargeable LED lantern ideal for camping and outdoor activities.,34.99,Outdoor,Camping Equipment,2024-06-30 02:39:42
+88,Garden Vegetable Chips,"Crispy chips made from assorted garden vegetables, lightly salted.",3.49,Food - Snacks,Vegetable Snacks,2023-07-31 05:51:07
+89,Spinach and Feta Stuffed Chicken Breast,"Juicy chicken breast stuffed with spinach and feta cheese, seasoned to perfection.",8.99,Food - Meat,Prepared Meals,2024-04-22 09:29:44
+90,Ramen Noodle Soup Cups,Instant ramen cups with flavor-packed broth.,1.29,Food - Prepared Meals,Instant Meals,2023-05-31 09:56:32
+91,Wildflower Honey,Natural honey sourced from wildflowers.,4.99,Food - Condiments,Syrups,2022-12-02 18:39:28
+92,Whole Wheat Pita Bread,"Soft and fluffy whole wheat pita bread, great for wraps.",2.79,Food - Bread,Whole Grain Breads,2022-08-19 11:51:17
+93,Jump Rope with Counter,Durable jump rope with built-in counter for workouts.,12.99,Fitness,Cardio Equipment,2022-06-14 14:52:10
+94,Teriyaki Stir-Fry Sauce,Savory teriyaki sauce for stir-frying veggies or meats.,3.49,Food - Condiments,Sauces,2024-12-29 17:11:24
+95,Chocolate Dipped Fruit,"Fruits dipped in rich chocolate, perfect for desserts.",5.99,Food - Snacks,Sweet Snacks,2024-08-19 16:31:00
+96,Cinnamon Sugar Popcorn,Sweet popcorn coated in a mixture of cinnamon and sugar.,2.89,Food - Snacks,Savory Snacks,2023-10-04 08:18:57
+97,Honeycrisp Apple Chips,Crispy and sweet dried apple slices,3.49,Food - Snacks,Dried Fruits,2022-06-13 01:26:03
+98,Tofu,"Firm tofu, a great plant-based protein option.",2.49,Food - Meat Alternatives,Plant-Based Proteins,2023-10-23 18:05:19
+99,Indoor Plants,Assorted indoor plants for home decor.,19.99,Garden,Houseplants,2022-01-05 11:31:56
+100,Bike Helmet,Lightweight bike helmet with adjustable fit.,34.99,Bicycles,Accessories,2022-03-14 17:52:04
+101,Rustic Italian Bread,"Freshly baked rustic bread, perfect for sandwiches or dipping in olive oil.",3.59,Food - Bakery,Breads,2022-07-28 13:33:42
+102,Herb Garlic Butter,"A flavorful garlic butter blend, perfect for cooking or baking.",3.99,Food - Condiments,Herbal Butters,2022-01-17 12:09:56
+103,Low-Fat Cottage Cheese,"Creamy cottage cheese, perfect for healthy snacking.",2.99,Food - Dairy,Cottage Cheese,2022-04-26 17:52:40
+104,Children's Garden Tool Set,Colorful and child-friendly gardening tools for little hands.,22.99,Garden,Gardening Tools,2024-04-20 05:18:44
+105,Mobile Workbench,Sturdy mobile workbench with storage options.,199.99,Tools,Workbenches,2024-04-18 22:59:48
+106,Blackberry Jam,Delicious homemade style blackberry jam.,4.29,Food - Condiments,Fruit Spreads,2023-03-19 22:01:30
+107,Running Shorts,Lightweight and breathable running shorts for your workouts.,34.99,Clothing - Activewear,Running Shorts,2023-10-02 14:43:08
+108,Butternut Squash Ravioli,"Delicate ravioli filled with roasted butternut squash and spices, perfect with a sage butter sauce.",6.29,Food - Frozen Foods,Frozen Pasta Dishes,2023-01-02 22:20:34
+109,Leather Crossbody Bag,A chic leather crossbody bag for everyday use.,89.99,Clothing - Bags,Handbags,2024-05-24 23:33:38
+110,Honey Roasted Chickpeas,Crispy chickpeas roasted with honey for a sweet and satisfying snack.,3.29,Food - Snacks,Savory Snacks,2022-08-19 20:15:42
+111,Knitted Infinity Scarf,A warm knitted scarf to keep you cozy in winter.,29.99,Clothing - Accessories,Scarves,2024-09-20 22:31:03
+112,Mediterranean Couscous Salad,"Couscous salad with cucumbers, tomatoes, feta, and olives, ready to eat.",5.49,Food - Salads,Grain Salads,2022-10-13 03:38:23
+113,Vegan Mac & Cheese,Creamy vegan mac and cheese made with cashew cheese.,8.99,Food - Frozen,Frozen Meals,2022-10-21 23:53:57
+114,Floral Wrap Top,A feminine wrap top with a beautiful floral print.,49.99,Clothing - Tops,Women's Tops,2023-10-24 11:18:21
+115,Rustic Italian Bread,"Freshly baked rustic bread, perfect for sandwiches or dipping in olive oil.",3.59,Food - Bakery,Breads,2022-05-27 23:32:00
+116,Maple Cinnamon Granola,"Crunchy granola mixed with maple syrup and cinnamon, perfect for breakfast or snacks.",4.29,Food - Cereals,Granola,2024-06-19 05:11:20
+117,Portable Projector,Compact projector for movies and presentations on the go.,199.99,Electronics,Home Entertainment Equipment,2022-05-22 10:51:19
+118,Tofu,"Firm tofu, a great plant-based protein option.",2.49,Food - Meat Alternatives,Plant-Based Proteins,2022-03-21 23:35:52
+119,Organic Coconut Oil,"Cold-pressed coconut oil, perfect for cooking, baking, or skin care.",8.99,Food - Oils,Oils,2022-09-17 10:46:45
+120,Popcorn Chicken,"Crispy chicken bites, perfect for dipping.",6.49,Food - Frozen,Frozen Snacks,2022-06-25 13:24:00
+121,Stuffed Grape Leaves,"Grape leaves stuffed with rice and herbs, ready to eat.",5.79,Food - Prepared Foods,International Cuisine,2024-03-20 18:05:18
+122,Pineapple Teriyaki Chicken Mix,A perfect blend of pineapple and teriyaki for stir-fry.,6.99,Food - Meat,Marinades and Sauces,2024-01-15 22:24:54
+123,Granola Clusters,"Crunchy granola clusters, perfect for snacking or topping yogurt.",4.99,Food - Cereal,Granola,2024-06-14 09:39:35
+124,Pet Tracking Collar,GPS pet collar that helps locate your pet via smartphone app.,59.99,Pets,Pet Accessories,2023-01-03 06:33:49
+125,Stuffed Bell Peppers,Bell peppers stuffed with rice and vegetables,5.99,Food - Frozen Meals,Frozen Vegetarian Meals,2022-09-30 19:16:52
+126,Matcha Green Tea Powder,High-quality matcha for making traditional tea or lattes.,14.99,Food - Beverages,Tea,2023-01-29 15:28:50
+127,Taro Chips,"Crispy chips made from taro root, a wonderful snack.",3.59,Food - Snacks,Savory Snacks,2024-11-06 22:52:10
+128,Kids' Outdoor Explorer Kit,Fun kit for aspiring explorers with binoculars and a compass.,24.99,Toys,Outdoor Play Toys,2022-05-07 05:50:40
+129,Smartphone Gimbal,Stabilizing gimbal for smooth video recording.,89.99,Electronics,Camera Accessories,2023-05-30 19:40:02
+130,BBQ Lentil Chips,Savory lentil chips with BBQ flavor,3.49,Food - Snacks,Healthy Snacks,2024-07-19 00:47:16
+131,Fruit and Nut Bars,Individually packaged bars made with dried fruits and nuts.,1.99,Food - Snacks,Healthy Snacks,2024-11-24 11:15:09
+132,High-Quality Yoga Mat,Non-slip mat designed for yoga and fitness exercises.,34.99,Fitness,Yoga Equipment,2022-11-11 05:10:09
+133,Electric Opener for Jars and Bottles,Easily opens jar lids and bottle caps with one touch.,24.99,Kitchen,Kitchen Gadgets,2023-04-22 08:20:56
+134,Oven-Baked Sweet Potato Fries,"Crispy sweet potato fries, perfectly seasoned and baked to perfection.",3.99,Food - Frozen Foods,Frozen Vegetables,2022-12-11 02:47:26
+135,Cranberry Orange Oatmeal,Instant oatmeal flavored with cranberries and orange zest for breakfast.,2.49,Food - Breakfast,Instant Breakfast,2023-12-25 03:25:01
+136,Vegetarian Chili,"Hearty chili made with beans and vegetables, a savory meal option.",3.99,Food - Canned Goods,Soups & Broths,2023-12-19 09:19:38
+137,Stainless Steel Water Pitcher,Insulated pitcher to keep beverages cold or hot.,39.99,Kitchen,Drinkware,2023-09-15 05:10:03
+138,Banana Peanut Butter Smoothie,Frozen smoothie mix with bananas and peanut butter for a quick drink.,5.49,Food - Frozen Foods,Frozen Smoothies,2023-01-22 07:27:45
+139,Pasta Maker,Manual pasta maker for homemade pasta.,39,Kitchen,Small Appliances,2024-12-12 22:46:53
+140,Buffalo Stilton Cheese,Spicy blue cheese with a hint of buffalo flavor.,8.99,Food - Cheese,Specialty Cheeses,2024-09-12 20:46:20
+141,Deep Tissue Massage Gun,Rechargeable massage gun for relieving muscle soreness.,89.99,Health,Injury Prevention & Recovery,2022-07-19 21:27:26
+142,Portable Camping Shower,Convenient shower system for camping and outdoor activities.,39.99,Outdoor,Camping Equipment,2023-10-06 10:54:28
+143,Raspberry Tart,A delicious tart filled with fresh raspberry filling.,5.49,Food - Baked Goods,Pies and Tarts,2023-04-09 03:24:41
+144,Blackberry Compote,"Sweet blackberry compote, perfect for topping desserts.",5.29,Food - Condiments,Fruit Spreads,2023-01-22 14:43:54
+145,Electric Nail File Kit,Professional-grade nail care set for manicures and pedicures.,34.99,Beauty,Nail Care,2024-11-19 10:43:01
+146,Travel Document Organizer,"Organize travel documents, passport, and cards.",15.99,Travel,Travel Accessories,2024-01-20 09:57:36
+147,Hiking Boots,Comfortable hiking boots for outdoor adventures.,79.99,Footwear,Outdoor Footwear,2022-05-15 16:31:53
+148,Pasta Portion Control Measure,Tool for measuring perfect pasta portions every time.,9.99,Kitchen,Cooking Tools & Utensils,2024-08-18 00:16:14
+149,Buttermilk Pancakes,Fluffy pancakes with buttermilk flavor.,3.99,Food - Breakfast,Pancakes & Waffles,2024-10-19 20:16:31
+150,Chocolate Syrup,Rich chocolate syrup for ice cream or beverages.,2.99,Food - Condiments,Syrups,2024-12-16 01:59:09
+151,Heart-Shaped Baking Molds,Love-themed molds for creating desserts and treats.,10.99,Kitchen,Cookware,2022-10-02 07:55:45
+152,Silicone Baking Mat Set,Non-stick and reusable mats for easy baking.,24.99,Kitchen,Baking Accessories,2023-04-16 06:53:41
+153,Desk Lamp with USB Port,Modern desk lamp that features a built-in USB charging port.,29.99,Office,Lighting,2024-05-21 01:55:26
+154,Californian Raisins,"Sweet dried raisins, perfect for snacks or baking.",3.19,Food - Dried Fruits,Dried Fruits,2024-04-01 09:08:06
+155,Home Office Chair,Ergonomic office chair with lumbar support and adjustable height.,199.99,Furniture,Office Furniture,2023-08-12 22:09:55
+156,Wall Planner,Large wall planner for organizing schedules.,19.99,Office,Organizational Tools,2024-11-27 09:11:48
+157,Coconut Almond Granola,"Crunchy granola made with oats, almonds, and coconut flakes.",4.99,Food - Breakfast,Granola & Muesli,2023-12-12 16:49:42
+158,Pet First Aid Kit,Essential kit for taking care of your pets' health emergencies.,29.99,Pets,Pet Health and Care,2023-04-03 04:17:36
+159,Portable Solar Generator,Eco-friendly generator for outdoor adventures.,399.99,Outdoor,Outdoor Accessories,2023-07-25 03:29:40
+160,Bluetooth Car Adapter,Connect your phone to the car's audio system via Bluetooth.,24.99,Automotive,Automotive Accessories,2024-06-02 11:56:15
+161,Jigsaw Puzzle,500-piece jigsaw puzzle featuring beautiful scenery.,14.99,Toys,Puzzles,2024-03-29 12:26:27
+162,Peach Slices in Syrup,"Sweet and tender peach slices preserved in syrup, great for desserts.",2.59,Food - Canned Goods,Canned Fruits,2024-10-22 09:03:45
+163,Puzzle,Challenging 1000-piece jigsaw puzzle for all ages.,27.99,Toys,Jigsaw Puzzles,2022-01-19 00:00:29
+164,Chocolate Syrup,Rich chocolate syrup for ice cream or beverages.,2.99,Food - Condiments,Syrups,2023-01-20 12:25:23
+165,Lightweight Backpacking Tent,Easy-to-set up tent designed for campers and hikers.,129.99,Outdoor,Camping Equipment,2022-05-19 07:09:15
+166,Smart LED Light Strip,"Customizable RGB LED light strip, perfect for mood lighting.",29.99,Home,Smart Home & Security,2022-08-15 14:59:00
+167,Window A/C Unit,Energy-efficient window air conditioner for cooling.,299.99,Home Appliances,Cooling Appliances,2022-01-16 18:53:02
+168,Insulated Sport Tumbler,Vacuum-insulated tumbler for beverages on the go.,22.99,Fitness,Hydration Gear,2023-05-04 17:47:58
+169,Set of Silicone Baking Molds,Flexible molds perfect for baking cakes and pastries.,15.99,Kitchen,Baking Accessories,2022-10-07 12:57:45
+170,Desk Organizer Set,Stylish desk set to keep your workspace tidy and organized.,29.99,Office,Office Supplies,2024-09-25 23:55:33
+171,Travel Pillow,Memory foam travel pillow for neck support.,22.99,Travel,Travel Accessories,2024-01-29 20:39:21
+172,Traditional Hummus,Creamy chickpea dip blended with tahini and garlic.,3.29,Food - Dips,Mediterranean Dips,2023-11-20 13:16:40
+173,LED Flashlight with Rechargeable Batteries,Bright flashlight with rechargeable batteries included.,19.99,Outdoor,Camping Equipment,2024-05-12 07:09:09
+174,Digital Stopwatch Timer,Accurate stopwatch for timing events and workouts.,12.99,Fitness,Fitness Accessories,2023-04-08 10:33:31
+175,Gluten-Free Biscuits,Fluffy biscuits made without gluten,3.79,Food - Baking,Baking Ingredients,2023-03-15 16:23:11
+176,Greek Yogurt Parfait,"Layered Greek yogurt with granola and mixed berries, ready to enjoy.",4.49,Food - Dairy,Yogurt,2023-09-02 13:27:51
+177,Garlic Parmesan Roasted Nuts,"Savory, roasted nuts seasoned with garlic and parmesan.",4.89,Food - Nuts,Savory Nuts,2022-02-17 14:28:59
+178,Cold Brew Coffee Maker,Brews coffee with a smooth flavor without bitterness.,34.99,Kitchen,Coffee Equipment,2024-07-06 14:35:15
+179,Vanilla Ice Cream,"Creamy and rich vanilla ice cream, a classic dessert.",4.99,Food - Frozen Foods,Frozen Desserts,2022-08-17 12:19:11
+180,Mini Air Hockey Table,Fun tabletop air hockey for home or office.,39.99,Toys,Miniature Sports Games,2023-06-26 03:46:42
+181,Multicolored LED Strip Lights,Flexible LED lights for creative home lighting designs.,29.99,Home,Lighting & Lamps,2022-11-30 02:18:56
+182,Rice Pudding,Creamy dessert made with rice and cinnamon.,2.29,Food - Desserts,Dairy Desserts,2022-12-02 12:36:10
+183,Spicy Vegetable Sushi Rolls,Vegan sushi filled with spicy vegetables and avocado.,8.49,Food - Prepared Foods,Vegetarian Meals,2024-03-03 16:18:36
+184,Californian Raisins,"Sweet dried raisins, perfect for snacks or baking.",3.19,Food - Dried Fruits,Dried Fruits,2022-02-01 16:18:36
+185,Infrared Space Heater,Energy-efficient infrared heater for home use.,99.99,Home Appliances,Heating Appliances,2023-11-13 10:43:36
+186,Nutritional Yeast,A healthy vegan cheese alternative packed with nutrients and flavor.,3.59,Food - Pantry,Condiments,2023-08-16 22:21:07
+187,Matcha Green Tea Powder,High-quality matcha for making traditional tea or lattes.,14.99,Food - Beverages,Tea,2022-06-05 03:50:37
+188,Organic Whole Grain Oats,Whole grain oats that are perfect for breakfast or baking.,2.49,Food - Breakfast,Breakfast Cereals,2024-01-31 18:16:58
+189,Wrap Front Midi Skirt,"Elegant midi skirt with a wrap design, great for both formal and casual events.",44.99,Clothing - Bottoms,Bottoms,2024-06-08 14:22:37
+190,Creamy Garlic Dressing,"Rich and creamy dressing with garlic flavor, perfect for salads.",3.99,Food - Condiments,Dressing,2022-05-27 15:09:33
+191,Premium Flashlight,High-intensity flashlight with adjustable focus and brightness.,19.99,Outdoor,Camping Equipment,2022-12-24 22:51:52
+192,Buffalo Cauliflower Wings,Crispy cauliflower bites tossed in spicy buffalo sauce.,6.99,Food - Frozen Foods,Frozen Appetizers,2022-04-27 07:12:05
+193,Coconut Oil Spray,A zero-calorie coconut oil spray for cooking and baking.,4.99,Food - Cooking Oils,Cooking Oils,2023-09-07 11:06:02
+194,Herb Seasoned Rice,A flavorful rice side dish seasoned with herbs and spices.,2.99,Food - Sides,Rice,2024-02-27 12:12:24
+195,BBQ Lentil Chips,Savory lentil chips with BBQ flavor,3.49,Food - Snacks,Healthy Snacks,2024-07-31 09:55:24
+196,Carrot Sticks,"Freshly cut carrot sticks, perfect for snacking.",2.49,Food - Produce,Vegetable Snacks,2022-04-12 05:38:43
+197,Electric Butter Churn,Automatic churner for making butter at home.,49.99,Kitchen,Small Appliances,2024-12-17 00:29:18
+198,Electric Food Steamer,Electric food steamer for healthy cooking.,59.99,Kitchen,Small Appliances,2023-10-16 15:39:38
+199,Coconut Curry Lentils,Lentils cooked in a coconut curry for a hearty meal.,5.79,Food - Canned Goods,Canned Vegetarian Meals,2022-09-02 20:45:28
+200,Pet Travel Bowl,Collapsible travel bowl for pets on the go.,10.99,Pets,Pet Accessories,2023-11-07 15:04:08
+201,Protein Bar Variety Pack,A pack of assorted nut and protein bars for a quick energy boost.,12.99,Food - Snacks,Healthy Snacks,2023-04-07 07:14:17
+202,Golf Putting Green,Indoor putting green for practicing your putting skills.,79.99,Sports,Golf,2022-03-03 12:45:14
+203,Terry Cloth Robe,"Soft and comfortable robe, perfect for lounging at home.",59.99,Clothing - Loungewear,Bathrobes,2023-12-03 08:44:27
+204,Travel Document Organizer,"Organize travel documents, passport, and cards.",15.99,Travel,Travel Accessories,2023-09-16 13:15:44
+205,Portable Camping Shower,Convenient shower system for camping and outdoor activities.,39.99,Outdoor,Camping Equipment,2022-07-30 09:57:40
+206,Puzzle 3D Model Kit,3D model puzzle kit for creative builders.,22.99,Toys,Educational Toys,2024-10-24 18:30:08
+207,Smart Light Bulbs,Color-changing smart LED bulbs compatible with Alexa.,34.99,Smart Home,Smart Lighting,2023-06-05 07:20:47
+208,Electric Egg Cooker,Automatically cooks eggs to your desired level.,29.99,Kitchen,Small Appliances,2023-12-25 21:06:07
+209,Wrap Jumpsuit,Chic wrap jumpsuit that flatters the body and is perfect for any occasion.,54.99,Clothing - Jumpsuits,Jumpsuits,2022-06-29 13:50:04
+210,Teriyaki Beef Strips,Marinated beef strips in teriyaki sauce for easy grilling.,7.49,Food - Frozen Meals,Frozen Meat Meals,2024-06-06 09:27:33
+211,Chocolate Mint Protein Shake,A nutritious shake with rich chocolate and refreshing mint flavors.,3.99,Food - Beverages,Health Drinks,2023-11-16 19:49:44
+212,Pumpkin Puree,"Canned pumpkin puree, perfect for pies and soups.",2.99,Food - Canned Goods,Vegetable Purees,2024-12-05 08:34:15
+213,Aeropress Coffee Maker,Portable coffee maker for rich brews on the go.,29.99,Kitchen,Coffee Equipment,2022-04-29 04:48:11
+214,Classic Baseball Cap,A timeless baseball cap that adds a sporty touch to any outfit.,24.99,Clothing - Accessories,Headwear,2023-04-16 03:21:09
+215,Pumpkin Spice Granola,Crunchy granola with pumpkin spice flavor.,4.99,Food - Breakfast,Granola/Cereal,2024-02-08 15:01:05
+216,Portable Refrigerator Freezer,Compact fridge ideal for camping and road trips.,299.99,Outdoor,Camping Equipment,2022-07-08 16:32:22
+217,Basmati Rice,"Aromatic long-grain basmati rice, perfect for curries.",5.79,Food - Grains,Rice,2024-09-29 09:40:29
+218,Pet Grooming Kit,Complete grooming kit for dogs and cats.,39.99,Pets,Grooming Supplies,2022-11-07 04:35:05
+219,Taro Chips,"Crispy chips made from taro root, a wonderful snack.",3.59,Food - Snacks,Savory Snacks,2022-02-20 18:40:47
+220,Noise-Canceling Headphones,High-quality headphones that block out external noise for immersive listening.,119.99,Audio,Headphones,2024-06-09 16:50:30
+221,Peach Mango Smoothie,A refreshing blend of peaches and mangoes for a delicious smoothie.,3.49,Food - Beverages,Smoothies,2024-02-26 02:33:23
+222,Coconut Milk Yogurt,Creamy yogurt made with coconut milk,2.99,Food - Dairy Alternatives,Plant-Based Yogurt,2022-12-29 05:42:04
+223,Fitness Resistance Bands Set,Variety of bands suitable for all fitness levels.,34.99,Fitness,Strength Training Equipment,2023-04-18 09:03:41
+224,Sports Bottle,BPA-free sports bottle with flip-top lid.,15.99,Fitness,Hydration Gear,2024-05-06 22:50:58
+225,Wooden Puzzle Game,Classic wooden puzzle game for kids and adults.,14.99,Toys,Puzzles,2024-11-21 21:36:25
+226,Deluxe First Aid Kit,Comprehensive first aid kit for home and travel.,39.99,Health,Emergency Preparedness & First Aid,2022-05-08 03:55:20
+227,Mini Indoor Hydroponic Garden,Grow herbs indoors with this easy-to-use hydroponic garden system.,59.99,Garden,Indoor Gardening Supplies,2023-02-10 00:02:07
+228,Cacao Nibs,"Crunchy cacao nibs, great for adding to smoothies or baking.",6.49,Food - Baking,Baking Ingredients,2024-11-16 21:10:05
+229,Pesto Pasta Sauce,Rich basil pesto sauce for pasta and more.,3.99,Food - Sauces,Pasta Sauces,2024-02-23 15:22:25
+230,Dark Chocolate Almond Butter Cups,Rich almond butter encased in dark chocolate.,4.99,Food - Snacks,Nut-Based Snacks,2022-06-21 22:35:12
+231,Peanut Butter,"Creamy and smooth peanut butter, perfect for sandwiches.",3.79,Food - Condiments,Nut Butters,2022-12-04 00:41:42
+232,Pumpkin Spice Pancake Mix,Pancake mix infused with seasonal pumpkin spice flavor.,3.49,Food - Breakfast,Pancake and Waffle Mixes,2023-05-29 19:45:25
+233,Spicy Snack Mix,A crunchy blend of nuts and pretzels with a spicy kick.,4.99,Food - Snacks,Savory Snacks,2024-04-02 14:48:00
+234,Electric Heat Pad,Microwaveable heat pad for soothing muscle aches.,24.99,Health,Pain Relief,2022-01-26 09:17:02
+235,Coconut Chia Pudding,Creamy chia pudding made with coconut milk and topped with mango.,3.49,Food - Dairy,Dairy Alternatives,2022-11-07 21:59:57
+236,Classic Black Dress,A versatile black dress that can be styled for any occasion.,79.99,Clothing - Dresses,Evening Wear,2023-05-19 00:59:47
+237,Camera Lens Cleaning Kit,Complete cleaning kit for camera lenses.,14.99,Photography,Camera Accessories,2024-03-15 22:11:10
+238,Mango Chunks,Frozen mango chunks for smoothies or snacking.,4.89,Food - Frozen Fruits,Frozen Fruits,2024-07-15 02:32:11
+239,Rechargeable Electric Screwdriver,Convenient electric screwdriver for DIY projects at home.,39.99,Tools,Power Tools,2023-09-01 03:23:02
+240,Wireless HDMI Receiver,Stream HD video wirelessly from devices to TV.,49.99,Electronics,Wireless Video Transmission,2022-09-13 05:12:41
+241,Roasted Garlic Aioli,Flavored aioli made with roasted garlic,3.79,Food - Condiments,Dips,2024-10-08 02:36:14
+242,Fresh Cilantro,"Bright and fragrant cilantro, great for garnishes.",1.49,Food - Produce,Herbs & Spices,2022-01-17 07:39:55
+243,Fashionable Belt Bag,Trendy belt bag for hands-free carrying.,34.99,Accessories,Bags,2022-05-19 04:28:18
+244,Kids' Trampoline,Safe and fun trampoline for children.,139.99,Toys,Outdoor Activity Toys,2022-03-06 14:31:33
+245,Garlic Parmesan Roasted Potatoes,Oven-roasted potatoes tossed in garlic and parmesan cheese seasoning.,3.99,Food - Sides,Vegetable Sides,2024-12-30 15:44:37
+246,Nature Explorer Lens Kit,Magical lens kit for kids to explore the outdoors.,19.99,Toys,Outdoor Play Toys,2022-03-03 20:16:30
+247,Coconut Bowls Set,Handmade eco-friendly bowls made from real coconuts.,22.99,Kitchen,Dinnerware,2024-04-29 08:01:11
+248,Electric Razor,Rechargeable electric razor for a smooth shave.,59.99,Health,Personal Care & Grooming,2023-03-14 11:46:46
+249,Organic Brown Sugar,Natural sweetener for baking and cooking.,2.49,Food - Baking,Sweeteners,2022-03-13 03:52:40
+250,Self-Massaging Pillow,Comfortable pillow with built-in massage features.,49.99,Health,Sleep & Relaxation,2024-04-24 02:41:49
+251,Honey Garlic Shrimp,"Shrimp marinated in a honey garlic sauce, ready to cook.",8.49,Food - Seafood,Prepared Seafood,2024-07-30 10:48:00
+252,Ready-to-Eat Chili,"Spicy chili in a can, ready to eat for a filling meal.",2.99,Food - Soups,Chili,2023-01-27 11:17:05
+253,Wooden Puzzle Game,Classic wooden puzzle game for kids and adults.,14.99,Toys,Puzzles,2024-04-11 08:38:25
+254,Portable Charger with Solar Panel,Eco-friendly charger with a built-in solar panel for outdoor use.,45.99,Electronics,Solar Power Accessories,2023-11-26 16:48:15
+255,Peach Salsa,Sweet and spicy salsa made with fresh peaches.,3.29,Food - Dips,Fruit Dips,2023-08-11 08:18:30
+256,Organic Coconut Flakes,Unsweetened coconut flakes for baking and snacking.,3.49,Food - Baking,Baking Ingredients,2022-08-30 13:27:43
+257,Garden Tool Set,Complete set of gardening tools for all your needs.,34.99,Garden,Garden Tools,2023-03-17 00:47:20
+258,Pesto Pasta Salad,Cold pasta salad tossed with pesto and fresh vegetables.,4.99,Food - Prepared Foods,Salads,2022-04-29 20:37:59
+259,Natural Soy Candles,Eco-friendly soy candles with a variety of scents.,19.99,Home,Home Fragrance & Accessories,2022-08-07 23:38:42
+260,Multi-Port USB Hub,USB hub for expanding ports on computers and laptops.,19.99,Electronics,Computer Accessories,2023-12-12 12:10:58
+261,Artisan Flatbreads,"Thin and crispy flatbreads, perfect for dips.",2.99,Food - Bakery,Breads,2023-01-09 12:36:19
+262,Wireless Charger Stand,Convenient charging stand for smartphones and devices.,24.99,Electronics,Charging Accessories,2023-02-01 23:17:19
+263,Peanut Butter Pretzel Bites,Crunchy pretzel bites filled with peanut butter,4.19,Food - Snacks,Nut-Based Snacks,2022-10-01 22:42:31
+264,Bluetooth Sleep Headphones,Comfortable wireless headphones designed for sleeping.,29.99,Audio,Sleep Aids,2022-12-22 11:23:57
+265,Noise Reduction Headphones,Passive noise reduction headphones for focus.,39.99,Audio,Headphones & Earbuds,2023-12-18 15:39:57
+266,Pesto Genovese,Traditional basil pesto made with extra virgin olive oil.,6.49,Food - Condiments,Sauces,2024-03-04 06:50:56
+267,Vegetable Fried Rice Mix,A quick and easy fried rice mix with colorful veggies and savory seasoning.,3.99,Food - Frozen Food,Frozen Meals,2022-10-07 02:50:20
+268,Sriracha Sauce,Spicy chili sauce for an extra kick in your meals.,3.19,Food - Condiments,Hot Sauces,2022-06-06 15:58:12
+269,Phone Screen Protector,Tempered glass screen protector for smartphones.,12.99,Accessories,Mobile Accessories,2023-01-03 04:11:26
+270,Home Office Chair,Ergonomic office chair with lumbar support and adjustable height.,199.99,Furniture,Office Furniture,2022-05-09 22:51:07
+271,Vegetable Lasagna,"Layers of pasta, veggies, and cheese baked to perfection.",6.99,Food - Frozen Foods,Frozen Meals,2022-10-02 10:14:50
+272,Self-Adhesive Wallpaper,Peel and stick wallpaper for easy home decor changes.,34.99,Home,Decorative Wall Art & Accessories,2022-01-15 21:19:48
+273,Pesto Pasta Salad,Cold pasta salad tossed with pesto and fresh vegetables.,4.99,Food - Prepared Foods,Salads,2023-07-03 17:37:53
+274,Electric Pressure Cooker,"Multi-function pressure cooker that can sauté, steam, and slow cook.",89.99,Kitchen,Small Appliances,2023-12-15 14:27:04
+275,Smart WiFi Plug,Control appliances remotely using your smartphone.,19.99,Smart Home,Smart Plugs & Outlets,2023-10-11 14:04:44
+276,Sweet Potato Noodles,"Pasta alternative made from sweet potatoes, gluten-free and rich in flavor.",3.79,Food - Pasta,Specialty Pasta,2024-10-01 17:52:11
+277,Luminous Night Light,Soft glow night light for children's rooms or bedside.,15.99,Home,Lighting & Lamps,2023-07-23 14:51:28
+278,Bicycle Lock,Heavy-duty bicycle lock for security.,29.99,Bicycles,Accessories,2022-11-08 06:12:11
+279,Outdoor Camping Lantern,Rechargeable LED lantern ideal for camping and outdoor activities.,34.99,Outdoor,Camping Equipment,2022-07-15 22:50:28
+280,Multi-Function Smartphone Holder,"Versatile holder that can be used on desks, cars, and more.",12.99,Electronics,Mobile Accessories,2024-06-16 04:53:46
+281,LED Strip Lights,Colorful LED strip lights for home decoration.,19.99,Home,Lighting & Lamps,2024-06-26 14:19:24
+282,Wooden Toy Train Set,Classic wooden train set for imaginative play.,29.99,Toys,Educational Toys,2022-01-29 16:25:34
+283,Reusable Snack Bags,Eco-friendly reusable bags for snacks.,14.99,Kitchen,Food Storage Solutions,2023-06-21 20:02:49
+284,Pet Water Bottle,Portable water bottle for pets when traveling.,18.99,Pets,Pet Hydration Supplies,2022-04-29 23:45:54
+285,Inspirational Wall Art,Quote wall art to inspire and motivate.,24.99,Home,Decorative Wall Art & Accessories,2024-12-01 05:18:10
+286,Ginger Turmeric Tea,Herbal tea blend with ginger and turmeric for a soothing drink.,3.49,Food - Beverages,Herbal Tea,2024-10-21 18:54:16
+287,Peach Salsa,Sweet and spicy salsa made with fresh peaches.,3.29,Food - Dips,Fruit Dips,2024-10-18 19:44:31
+288,Pita Bread,"Soft pita bread, perfect for sandwiches or dips.",2.99,Food - Bakery,Breads,2024-06-03 17:27:01
+289,Smart Scale,Wi-Fi smart scale for tracking weight and BMI.,59.99,Health,Fitness & Nutrition,2023-03-01 04:26:36
+290,Creative Puzzle Game,Challenging and fun puzzle game for all ages.,19.99,Toys,Educational Toys,2024-02-06 00:45:59
+291,Vegetable Medley,Mixed fresh vegetables for stir-frying or roasting.,2.99,Food - Produce,Mixed Vegetables,2023-02-12 07:30:05
+292,Chewy Granola Bars,Oats and honey bars with a chewy texture and nutty flavor.,3.49,Food - Snacks,Healthy Snacks,2023-04-14 01:11:39
+293,Siphon Coffee Maker,Unique coffee brewing method for a flavorful experience.,49.99,Kitchen,Coffee Equipment,2023-05-05 06:04:01
+294,Vegetable Spiralizer,Create spiraled vegetable noodles easily for healthy meals.,19.99,Kitchen,Food Preparation Tools,2022-10-17 01:51:12
+295,Sun Protection Clothing,UV-blocking clothing for outdoor activities.,44.99,Clothing,Outdoor Apparel,2022-02-24 01:28:16
+296,Frozen Pizza,Delicious frozen pizza with a variety of toppings.,7.99,Food - Frozen Foods,Frozen Meals,2022-10-19 23:29:03
+297,Pet Hair Vacuum Attachment,Special attachment for vacuum cleaners to remove pet hair easily.,14.99,Pets,Grooming Supplies,2022-08-20 21:18:40
+298,Dark Chocolate Bars,"Rich dark chocolate bars, perfect for a sweet treat.",2.99,Food - Snacks,Chocolate Snacks,2024-03-06 03:19:50
+299,Lemon Sorbet,Refreshing sorbet with a zesty lemon flavor.,4.99,Food - Frozen Desserts,Fruity Frozen Desserts,2022-08-22 21:16:42
+300,Yoga Mat,Non-slip yoga mat for optimal grip and comfort.,25,Fitness,Yoga Equipment,2023-04-05 02:25:38
+301,Strawberry Banana Smoothie Pack,Frozen smoothie pack with strawberries and bananas.,4.99,Food - Frozen,Frozen Snacks,2023-08-11 10:00:47
+302,Bluetooth Shower Speaker,Water-resistant Bluetooth speaker for showers.,24.99,Audio,Portable Speakers,2022-12-14 00:27:13
+303,Wall Decals for Kids,Fun and colorful wall decals for children's rooms.,24.99,Home,Home Decor,2023-04-24 07:40:05
+304,Maple Bacon Potato Chips,Savory potato chips with a hint of maple sweetness and crispy bacon flavor.,2.89,Food - Snacks,Savory Snacks,2024-03-10 13:51:29
+305,Nature Explorer Lens Kit,Magical lens kit for kids to explore the outdoors.,19.99,Toys,Outdoor Play Toys,2022-10-16 14:56:35
+306,Basil-infused Olive Oil,Extra virgin olive oil infused with fresh basil.,6.99,Food - Cooking Oil,Infused Oils,2022-07-23 05:10:48
+307,Puffed Rice Cake,Low-calorie rice cake for snacks.,2.49,Food - Snacks,Savory Snacks,2022-05-24 19:29:37
+308,Vegetarian Chili,"Hearty chili made with beans and vegetables, a savory meal option.",3.99,Food - Canned Goods,Soups & Broths,2022-02-05 20:29:02
+309,Animal Paw Print Soap Dispenser,Cute dispenser for bathrooms or kitchens featuring paw prints.,16.99,Home,Home Organization,2024-06-27 00:48:00
+310,Toilet Paper (12 rolls),Soft and strong toilet paper for everyday use.,8.99,Food - Household,Household Supplies,2023-11-05 12:13:08
+311,Strawberry Fruit Spread,Natural fruit spread bursting with real strawberry flavor.,3.59,Food - Jams & Jellies,Spreads,2024-07-02 21:09:42
+312,LED Desk Lamp with USB Charging Port,Modern lamp featuring a USB port for convenient charging.,29.99,Office,Lighting,2022-02-26 20:59:30
+313,Pet Training Pads,Absorbent training pads for puppies and kittens.,24.99,Pets,Training Supplies,2022-06-20 15:48:01
+314,Garden Tool Belt,Handy belt for carrying garden tools while working.,22.99,Garden,Garden Decor,2023-08-26 21:54:55
+315,Stainless Steel Water Bottle,Durable and insulated water bottle to keep beverages cold.,25.99,Fitness,Hydration Gear,2023-03-16 22:51:31
+316,Electrolyte Water Bottle,Water bottle that tracks hydration levels and adds electrolytes.,34.99,Fitness,Hydration Gear,2022-05-25 03:02:22
+317,Cranberry Citrus Sauce,"A tangy sauce made with cranberries and citrus zest, perfect for turkey and chicken dishes.",3.99,Food - Condiments,Fruit Sauces,2023-06-13 14:01:56
+318,Sliced Turkey Breast,"Oven-roasted sliced turkey, perfect for sandwiches.",5.49,Food - Deli Meats,Deli Meats,2022-04-02 14:23:09
+319,Collapsible Colander,Space-saving colander for rinsing fruits and vegetables.,14.99,Kitchen,Cookware,2024-06-10 04:46:58
+320,Kids' Gardening Kit,Complete set designed for children to learn gardening.,24.99,Toys,Outdoor Play Toys,2023-11-09 05:45:50
+321,Mediterranean Olives,A mix of brined Mediterranean olives for snacking.,6.49,Food - Condiments,Olive Products,2023-01-08 04:25:38
+322,Creamy Spinach Dip,"Deliciously creamy spinach dip, perfect for parties.",5.99,Food - Prepared Foods,Dips and Spreads,2023-03-18 06:51:29
+323,Organic Whole Wheat Flour,High-quality whole wheat flour for baking and cooking.,2.99,Food - Baking Goods,Baking Ingredients,2024-04-16 19:33:08
+324,Vegetarian Pizza,Frozen pizza loaded with vegetables and cheese.,5.49,Food - Frozen Foods,Frozen Vegetarian Meals,2022-12-04 04:29:22
+325,Cotton Tote Bag Set,Reusable tote bags for shopping and eco-friendly living.,29.99,Accessories,Bags,2022-08-07 18:56:11
+326,Dark Chocolate Almond Butter Cups,Rich almond butter encased in dark chocolate.,4.99,Food - Snacks,Nut-Based Snacks,2023-12-17 14:26:52
+327,Water-Resistant Bluetooth Speaker,Durable speaker designed for outdoor use with water resistance.,59.99,Audio,Portable Speakers,2023-10-21 20:26:42
+328,Banana Nut Oatmeal Cups,"Quick oatmeal cups with banana and nut flavor, great for breakfast.",2.99,Food - Breakfast,Healthy Breakfast Options,2022-11-13 22:51:49
+329,Mini Projector for Smartphones,Compact and portable projector for watching videos anywhere.,99.99,Electronics,Portable Projectors,2023-04-16 16:53:38
+330,Egg Noodles,"Wide egg noodles, perfect for casseroles and soups.",2.29,Food - Grains,Pasta,2023-07-28 16:31:01
+331,Plant-Based Meal Prep Containers,Eco-friendly meal prep containers for healthy eating.,18.99,Kitchen,Food Storage Solutions,2023-05-01 23:44:54
+332,Sporty Slide Sandals,Comfortable slide sandals for lounging by the pool.,24.99,Clothing - Footwear,Casual Footwear,2024-09-12 20:35:25
+333,Fitness Tracker with Heart Rate Monitor,Wearable device to track fitness activities and heart rate.,59.99,Fitness,Wearable Technology,2024-12-26 08:42:17
+334,Tomato Basil Soup,"A classic soup combining tomatoes and basil, great with grilled cheese sandwiches.",3.49,Food - Canned Goods,Soups & Broths,2023-06-13 11:13:18
+335,Cauliflower Rice Stir-Fry,Frozen cauliflower rice blended with mixed vegetables and seasonings.,4.99,Food - Frozen Foods,Frozen Vegetables,2024-08-10 04:27:19
+336,Vegetable Stir-Fry Kit,"A mix of fresh vegetables with a savory stir-fry sauce, ready to cook.",6.99,Food - Produce,Pre-Packaged Produce Kits,2023-06-23 04:35:49
+337,Rainbow Veggie Chips,"Colorful veggie chips made from beets, carrots, and sweet potatoes.",3.29,Food - Snacks,Healthy Snacks,2023-01-08 21:36:34
+338,Stylish Wireless Earbuds,True wireless earbuds with excellent sound quality.,59.99,Audio,Wireless Audio Accessories,2022-02-15 12:28:19
+339,Rice Pilaf Mix,Quick and easy rice pilaf mix for side dishes.,2.59,Food - Grains,Convenience Meal Kits,2022-10-27 06:49:40
+340,Pet Hair Removal Brush,Effective brush for removing loose hair from pets.,14.99,Pets,Grooming Supplies,2024-02-06 01:00:14
+341,Camera Tripod,Sturdy camera tripod for professional photography.,49.99,Photography,Camera Accessories,2023-09-01 15:45:41
+342,Kale and Quinoa Salad,"A nutritious salad with kale, quinoa, and a zesty lemon dressing.",6.49,Food - Salads,Healthy Salads,2024-12-25 19:32:07
+343,Zucchini Noodles,"Spiralized zucchini, a healthy alternative to pasta.",3.99,Food - Vegetables,Pasta Alternatives,2023-04-01 04:56:54
+344,Training Soccer Ball,Durable training soccer ball for practice.,19.99,Sports,Soccer,2024-09-04 01:38:34
+345,Balsamic Vinegar,"Rich and tangy balsamic vinegar, perfect for dressings.",4.99,Food - Condiments,Vinegars,2022-07-17 04:39:00
+346,Cold Brew Coffee Concentrate,"Rich and smooth cold brew coffee concentrate, just add water or milk.",7.99,Food - Beverages,Coffee,2023-05-09 22:20:51
+347,Beef Stew Meat,Tender beef chunks for slow-cooked stews.,5.99,Food - Meat,Red Meat,2024-10-13 08:41:47
+348,Sporty Leggings,Functional leggings designed for maximum comfort during workouts.,39.99,Clothing - Activewear,Fitness Apparel,2023-02-21 15:14:27
+349,Interchangeable Watch Bands,Set of stylish watch bands to customize your look.,24.99,Accessories,Watches,2023-04-15 04:04:26
+350,Fitness Activity Journal,Journal to record workouts and nutrition.,14.99,Fitness,Health & Wellness Tools,2024-07-03 12:45:46
+351,Spinach Pizza Rolls,"Frozen pizza rolls stuffed with spinach and cheese, perfect for snacking.",4.99,Food - Frozen Foods,Frozen Snacks,2022-07-02 17:41:25
+352,Spicy Thai Coconut Soup,"A ready-to-eat soup with coconut milk, spices, and vegetables.",3.99,Food - Soups,Specialty Soups,2023-05-23 05:52:42
+353,Multi-Function Meat Tenderizer,Kitchen tool for tenderizing meat to enhance flavors.,19.99,Kitchen,Kitchen Gadgets,2024-03-13 16:54:40
+354,Silicone Baking Molds,Set of flexible molds for baking cakes and pastries.,15.99,Kitchen,Baking Accessories,2023-12-02 13:55:13
+355,Foot Massager,Electric foot massager with heat settings.,79.99,Health,Wellness & Relaxation,2023-03-22 23:47:56
+356,Olive Oil,"Extra virgin olive oil, ideal for cooking and salads.",7.99,Food - Condiments,Cooking Oils,2023-03-25 05:23:49
+357,Cable Knit Beanie,A cozy cable knit beanie to keep your head warm in winter.,19.99,Clothing - Accessories,Headwear,2024-07-02 20:00:41
+358,Home Office Chair,Ergonomic office chair with lumbar support and adjustable height.,199.99,Furniture,Office Furniture,2024-10-13 19:32:17
+359,Window Bird Feeder,Suction cup bird feeder for close-up bird watching.,19.99,Outdoor,Outdoor Accessories,2024-07-18 04:43:35
+360,Granulated Sugar,Fine granulated sugar for all your baking needs.,2.49,Food - Baking,Baking Ingredients,2022-06-02 11:18:44
+361,Canvas Wall Art,Stylish wall art to enhance home decor.,39.99,Home,Decorative Wall Art & Accessories,2022-01-07 07:56:06
+362,Artisan Bread,"Freshly baked artisan bread, perfect for sandwiches or toasting.",4.59,Food - Bakery,Breads,2024-08-21 01:46:37
+363,Classic Caesar Salad Kit,Everything you need for a fresh and delicious Caesar salad.,4.99,Food - Salads,Salad Kits,2022-07-31 09:01:27
+364,Multi-Function Meat Tenderizer,Kitchen tool for tenderizing meat to enhance flavors.,19.99,Kitchen,Kitchen Gadgets,2022-09-01 20:33:27
+365,Portable Massage Gun,Personal massager for muscle recovery.,79.99,Health,Massage Therapy,2022-01-04 04:33:24
+366,Fashionable Belt Bag,Trendy belt bag for hands-free carrying.,34.99,Accessories,Bags,2024-02-13 16:41:24
+367,Cotton Tote Bag Set,Reusable tote bags for shopping and eco-friendly living.,29.99,Accessories,Bags,2024-03-25 19:14:16
+368,Marinated Artichokes,Artichoke hearts marinated in herbs and oil.,3.79,Food - Vegetables,Vegetables,2022-08-05 04:07:11
+369,Caraway Rye Bread,Artisan bread with caraway seeds for added flavor.,4.79,Food - Bakery,Breads,2023-12-09 16:10:50
+370,Artisan Bread,"Freshly baked artisan bread, perfect for sandwiches or toasting.",4.59,Food - Bakery,Breads,2024-02-24 07:22:43
+371,Mint Chocolate Chip Ice Cream,Creamy ice cream with refreshing mint flavor and chocolate chips.,4.99,Food - Frozen Desserts,Ice Cream Flavors,2023-11-16 13:04:59
+372,Coconut Macaroons,"Chewy cookies made with coconut, perfect for sweet cravings.",4.99,Food - Confectionery,Cookies & Biscuits,2023-08-26 22:32:09
+373,Portable Projector,Compact projector for movies and presentations on the go.,199.99,Electronics,Home Entertainment Equipment,2024-03-03 22:59:22
+374,Children's Science Experiment Lab Kit,STEM-based kit for kids featuring cool science experiments.,29.99,Toys,Educational Toys,2024-12-08 06:12:54
+375,Body Wash,Moisturizing body wash with natural ingredients.,12.99,Beauty,Bath & Body,2022-03-08 15:01:28
+376,Voice-Controlled Speaker,Smart speaker with Alexa and music streaming features.,99.99,Audio,Smart Speakers,2024-10-23 02:32:58
+377,Fridge Magnet Set,Fun fridge magnets to decorate your kitchen.,15.99,Home,Kitchen Accessories,2024-05-18 04:02:35
+378,Luxury Bath Robe,Soft and plush robe for comfort after the shower.,49.99,Clothing,Loungewear,2024-07-31 01:36:40
+379,Pepper Jack Cheese Sticks,"A spicy, flavorful cheese stick great for snacks or lunchboxes.",2.49,Food - Snacks,Savory Snacks,2022-09-19 22:18:32
+380,Italian Herb Balsamic Marinade,"A rich marinade perfect for meats and vegetables, infused with Italian herbs and balsamic vinegar.",3.99,Food - Condiments,Marinades and Sauces,2022-11-01 20:51:41
+381,Organic Coconut Yogurt,Dairy-free yogurt made from coconut milk.,4.49,Food - Dairy,Dairy Alternatives,2024-07-09 20:18:53
+382,Vegetable Pizza Rolls,"Frozen pizza rolls filled with vegetables and cheese, perfect for snacks.",6.49,Food - Frozen Foods,Frozen Snacks,2023-08-27 22:44:47
+383,Wireless Charger Stand,Convenient charging stand for smartphones and devices.,24.99,Electronics,Charging Accessories,2024-07-05 17:08:18
+384,Portable Pet Water Bottle,Travel-friendly water bottle for pets on the go.,18.99,Pets,Pet Accessories,2023-10-13 11:19:42
+385,Shredded Cheese,"Blend of cheddar and mozzarella cheese, great for recipes.",4.29,Food - Dairy,Cheese,2024-05-29 02:54:42
+386,Spaghetti Sauce,"Rich spaghetti sauce, a perfect pasta sauce.",2.99,Food - Canned Goods,Sauces & Condiments,2024-06-05 12:26:29
+387,Suction Cup Hooks,Reusable suction cup hooks for hanging items.,9.99,Home,Home Organization,2024-12-05 07:24:22
+388,Nature Explorer Lens Kit,Magical lens kit for kids to explore the outdoors.,19.99,Toys,Outdoor Play Toys,2024-03-08 18:28:17
+389,Almond Butter,Creamy almond butter made from roasted almonds.,6.49,Food - Condiments,Nut Butters,2024-07-13 11:42:20
+390,Hiking Water Bottle with Filter,8oz water bottle with built-in filter for clean drinking water.,29.99,Outdoor,Outdoor Accessories,2022-10-28 15:57:15
+391,Tropical Fruit Bowl,A mix of tropical fruits for a refreshing snack or dessert.,4.99,Food - Snacks,Dried Fruits,2024-08-31 01:10:58
+392,Cranberry Pecan Granola,Crunchy granola with cranberries and pecans.,3.99,Food - Breakfast Foods,Granola and Muesli,2023-07-08 16:59:10
+393,Peanut Butter Pretzel Nuggets,Crunchy pretzel nuggets filled with creamy peanut butter.,3.29,Food - Snacks,Candy,2023-03-24 02:42:21
+394,LED Desk Lamp,Dimmable LED desk lamp with USB charging port.,35,Home,Lighting & Lamps,2023-12-12 20:38:00
+395,Mechanical Pencil Set,"Precision pencils for drawing, sketching, and writing.",19.99,Office,Writing Instruments,2022-03-08 22:33:26
+396,Gaming Headset,Comfortable gaming headset with surround sound.,69.99,Gaming,Gaming Accessories,2023-03-03 13:26:49
+397,Californian Raisins,"Sweet dried raisins, perfect for snacks or baking.",3.19,Food - Dried Fruits,Dried Fruits,2023-02-23 12:28:56
+398,Sparkling Blood Orange Soda,A refreshing sparkling beverage with a bold blood orange flavor.,1.99,Food - Beverages,Sparkling Beverages,2022-02-15 04:33:43
+399,Almond Joy Snack Bars,Chewy snack bars with coconut and almonds coated in chocolate.,2.99,Food - Snacks,Healthy Snacks,2023-08-11 06:04:23
+400,Zucchini,"Fresh zucchini, versatile for grilling or sautéing.",0.79,Food - Produce,Vegetables,2022-07-16 07:20:06
+401,Kids' Crafting Station,Complete station with supplies for kids' art projects.,49.99,Toys,Creative Arts & Crafts,2023-06-19 05:58:47
+402,Stylish Wireless Earbuds,True wireless earbuds with excellent sound quality.,59.99,Audio,Wireless Audio Accessories,2022-05-25 19:36:12
+403,A-Line Skirt,"Classic A-line skirt that flatters every figure, perfect for work or play.",35.99,Clothing - Bottoms,Bottoms,2023-06-20 07:46:07
+404,Pizza Stone,Ceramic pizza stone for homemade pizzas.,29.99,Kitchen,Baking Accessories,2022-02-03 19:58:39
+405,Creamy Tomato Basil Soup,"Rich and creamy tomato basil soup, perfect with a grilled cheese.",3.29,Food - Canned Goods,Soups & Broths,2024-04-24 09:38:44
+406,Digital Wireless Camera,Secure digital wireless security camera system.,199.99,Home Security,Cameras,2023-10-13 07:59:42
+407,Ready-to-Eat Chili,"Spicy chili in a can, ready to eat for a filling meal.",2.99,Food - Soups,Chili,2024-04-05 06:26:54
+408,Smoked Gouda Cheese,Rich and creamy smoked Gouda cheese perfect for snacking.,5.49,Food - Dairy,Cheese,2023-09-23 00:35:48
+409,Low-Fat Cottage Cheese,"Creamy cottage cheese, perfect for healthy snacking.",2.99,Food - Dairy,Cottage Cheese,2024-09-05 11:44:37
+410,Chocolate Mint Cookies,Delicious cookies with rich chocolate flavor and a hint of mint.,2.29,Food - Baking,Cookies,2024-11-05 06:17:32
+411,Telescope,Beginner telescope for stargazing and exploring.,159.99,Outdoor,Outdoor Accessories,2022-05-22 12:58:38
+412,Smart Water Bottle,Water bottle that tracks your hydration levels.,39.99,Fitness,Hydration Gear,2022-10-31 17:44:26
+413,Luxury Bath Salts,Scented bath salts for relaxation and self-care.,19.99,Beauty,Bath & Body,2023-07-20 21:48:25
+414,Honey mustard chicken tenders,Golden crispy chicken tenders coated with honey mustard flavor.,7.99,Food - Meat,Prepared Poultry,2023-05-14 00:59:09
+415,Green Tea Matcha Powder,High-quality matcha powder for smoothies and baking.,15.99,Food - Beverages,Tea,2023-10-31 11:18:27
+416,Ready-to-Eat Chili,"Spicy chili in a can, ready to eat for a filling meal.",2.99,Food - Soups,Chili,2024-04-21 11:16:45
+417,Mint Chocolate Chip Ice Cream,Creamy ice cream with refreshing mint flavor and chocolate chips.,4.99,Food - Frozen Desserts,Ice Cream Flavors,2024-01-07 07:43:22
+418,Car Sunshade,Windshield sunshade for car interior protection.,19.99,Automotive,Automotive Accessories,2024-07-26 12:06:30
+419,Ice Cube Tray with Lid,Silicone tray for making ice cubes with a lid to prevent spills.,10.99,Kitchen,Ice Cube Trays,2022-09-21 03:09:09
+420,Pepperoni Pizza Roll-Ups,"Savory pizza filled with pepperoni and cheese, ready to microwave.",5.99,Food - Frozen Foods,Frozen Snacks,2024-09-04 15:12:20
+421,Ceramic Knife Set,Set of ceramic knives for precision slicing.,39.99,Kitchen,Cutlery,2023-11-02 05:50:42
+422,Frozen Mixed Vegetables,"A mix of carrots, peas, and corn, easy to stir-fry.",1.99,Food - Frozen,Frozen Vegetables,2023-03-03 21:35:06
+423,Garden Vegetable Soup,"A hearty soup filled with vegetables and herbs, perfect for a light meal.",3.29,Food - Canned Goods,Soups & Broths,2024-05-05 04:47:52
+424,Insulated Cooler,Leak-proof cooler bag ideal for picnics and camping.,39.99,Outdoor,Camping Equipment,2024-06-13 12:26:22
+425,Buffalo Cauliflower Bites,Spicy cauliflower bites for a vegetarian snack.,6.29,Food - Freezer,Frozen Snacks,2024-03-29 23:39:24
+426,Voice-Controlled Speaker,Smart speaker with Alexa and music streaming features.,99.99,Audio,Smart Speakers,2024-07-29 11:25:00
+427,Jigsaw Puzzle,500-piece jigsaw puzzle featuring beautiful scenery.,14.99,Toys,Puzzles,2023-02-23 21:10:12
+428,Trackpad for Laptop,Wireless trackpad for enhanced laptop navigation.,49.99,Accessories,Tech Accessories,2024-11-05 08:31:09
+429,Heavy Duty Gardening Tool Set,Comprehensive tool set for gardening enthusiasts.,49.99,Garden,Garden Tools,2024-03-28 19:00:29
+430,Honey Graham Crackers,Sweet and crunchy honey-flavored graham crackers.,3.29,Food - Snacks,Sweet Snacks,2024-08-29 21:55:25
+431,Party Mini Dress,"Eye-catching mini dress with sequins, ideal for party nights out.",69.99,Clothing - Dresses,Cocktail Dresses,2023-06-12 08:23:40
+432,Turmeric Ginger Tea,A soothing tea blend with turmeric and ginger for wellness.,3.29,Food - Beverages,Herbal Tea,2023-11-30 05:30:24
+433,Solar Charger,Portable solar charger for outdoor adventures.,39.99,Electronics,Portable Power Solutions,2023-12-14 01:15:25
+434,Fitness Resistance Bands Set,Variety of bands suitable for all fitness levels.,34.99,Fitness,Strength Training Equipment,2022-09-17 13:24:49
+435,Zucchini,"Fresh zucchini, versatile for grilling or sautéing.",0.79,Food - Produce,Vegetables,2023-11-05 13:21:03
+436,Digital Bullet Journal,Stylish digital journaling app for notes and organizing tasks.,24.99,Apps,Productivity,2022-04-04 04:24:22
+437,Air Mattress,Inflatable air mattress for convenient sleeping.,49.99,Outdoor,Camping Equipment,2023-08-19 12:15:25
+438,LED Christmas Tree Lights,String lights for decorating holiday trees.,34.99,Home,Seasonal Home Decor,2022-02-16 14:58:57
+439,Chickpeas,"Canned chickpeas, perfect for hummus or salads.",1.29,Food - Canned Goods,Canned Legumes,2022-05-06 04:40:40
+440,Breathable Face Mask Set,Comfortable and reusable face masks in different styles.,14.99,Health,Safety & Protection,2024-09-23 00:34:17
+441,Running Shorts,Lightweight and breathable running shorts for your workouts.,34.99,Clothing - Activewear,Running Shorts,2024-04-29 06:48:51
+442,Spicy Vegetable Sushi Rolls,Vegan sushi filled with spicy vegetables and avocado.,8.49,Food - Prepared Foods,Vegetarian Meals,2023-11-08 01:43:25
+443,Teriyaki Chicken Bowl,Ready-to-eat chicken bowl with teriyaki sauce and rice.,6.49,Food - Prepared Meals,Cuisine - Asian,2023-10-14 01:05:00
+444,Falafel Mix,Easy-to-make falafel mix for a tasty vegetarian meal.,2.79,Food - Baking & Cooking,Seasonings & Mixes,2024-02-06 05:24:20
+445,Teriyaki Tofu Stir-Fry,Tofu stir-fried with fresh vegetables in teriyaki sauce.,7.49,Food - Prepared Meals,Vegetarian Meals,2023-05-05 16:15:42
+446,Couscous,"Quick-cooking couscous, great as a side or base.",2.49,Food - Grains,Pasta,2022-10-12 07:28:19
+447,Herb-Infused Olive Oil,Premium olive oil infused with herbs for enhanced flavor.,8.99,Food - Oils,Oils,2024-11-26 03:12:21
+448,Safety Goggles,Protective goggles for DIY and construction work.,14.99,Safety,Personal Protective Equipment (PPE) & Disaster Preparedness,2024-11-30 11:45:41
+449,Pineapple Salsa,Fresh salsa made with pineapple and spices,4.29,Food - Condiments,Salsas & Dips,2023-02-20 18:08:20
+450,Compressed Towel Tablets,"Compact towels that expand when wet, ideal for travel.",12.99,Travel,Travel Accessories,2024-02-07 08:15:55
+451,Black Olives,"Sliced black olives, perfect for salads and pizzas.",1.99,Food - Canned Goods,Canned Vegetables,2023-02-17 23:11:25
+452,Electric Heat Press Machine,Ideal for creating custom designs on t-shirts and fabrics.,99.99,Crafts,Craft Supplies,2024-12-30 14:51:49
+453,Foam Building Blocks for Kids,Soft foam blocks perfect for building and imaginative play.,22.99,Toys,Building Toys,2023-01-19 13:59:45
+454,Baked Falafel,"Crispy baked falafel balls, perfect for salads",5.49,Food - Vegetarian,Snacks,2022-03-15 15:04:56
+455,Wall-Mounted Wine Rack,Stylish and modern holder for storing wine bottles on walls.,39.99,Home,Wine Storage Solutions,2024-02-18 22:47:32
+456,Barbecue Chicken Pizza,"Pizza topped with barbecue chicken, cheese, and red onions.",8.99,Food - Frozen Foods,Frozen Pizza,2023-06-23 13:48:32
+457,Pesto Pasta Sauce,Rich basil pesto sauce for pasta and more.,3.99,Food - Sauces,Pasta Sauces,2022-12-12 14:50:26
+458,Spaghetti Sauce,"Rich spaghetti sauce, a perfect pasta sauce.",2.99,Food - Canned Goods,Sauces & Condiments,2023-01-22 02:51:00
+459,Face Mask Set,Set of five reusable fabric face masks.,19.99,Health,Personal Care & Grooming,2022-12-19 05:41:34
+460,Set of Gardening Gloves with Claws,Multi-functional gloves for planting and digging without tools.,15.99,Garden,Gardening Accessories,2022-04-07 17:48:26
+461,Sous Vide Cooker,Precision cooker for perfect sous vide cooking.,79.99,Kitchen,Cooking Appliances,2024-03-15 02:34:48
+462,Chocolate Hazelnut Spread,"A creamy spread made with chocolate and hazelnuts, perfect for toast.",5.99,Food - Spreads,Nut Butters,2022-10-19 07:05:44
+463,Cucumber Lime Sparkling Water,Refreshing sparkling water with cucumber and lime flavor.,1.49,Food - Beverages,Sparkling Beverages,2023-05-02 03:51:56
+464,Green Tea Matcha Powder,High-quality matcha powder for smoothies and baking.,15.99,Food - Beverages,Tea,2024-11-17 19:42:27
+465,Hibiscus Herbal Tea,"Floral and refreshing herbal tea, great hot or iced.",3.29,Food - Beverages,Herbal Tea,2024-10-16 09:05:52
+466,Cauliflower Crust Pizza,A gluten-free pizza crust made from cauliflower.,7.99,Food - Freezer,Frozen Meals,2023-09-08 02:02:04
+467,Bamboo Cutting Board Set,Eco-friendly bamboo cutting boards in various sizes.,34.99,Kitchen,Kitchen Gadgets,2024-05-03 08:22:37
+468,Reusable Snack Bags,Eco-friendly reusable bags for snacks.,14.99,Kitchen,Food Storage Solutions,2023-10-30 11:02:41
+469,Gaming Headset,Comfortable gaming headset with surround sound.,69.99,Gaming,Gaming Accessories,2022-10-23 09:22:19
+470,Electric Bike,Eco-friendly electric bike with a 30-mile range.,899.99,Bicycles,Bicycles,2024-11-27 10:33:40
+471,Mixed Berry Smoothie Pack,"Frozen berries blend perfect for smoothies, just add yogurt.",5.99,Food - Frozen Food,Frozen Fruits,2023-01-04 14:03:27
+472,Portable Charcoal Grill,Compact charcoal grill perfect for tailgating.,89.99,Outdoor,Grilling Accessories,2024-04-03 09:47:49
+473,Dried Cranberries,"Sweet and tart dried cranberries, great for salads and baking.",4.29,Food - Snacks,Dried Fruits,2023-03-18 12:21:52
+474,Almond Butter Cups,"Rich chocolate cups filled with almond butter, a delicious treat.",3.29,Food - Snacks,Nut-Based Snacks,2023-01-05 16:05:45
+475,Wild Rice Pilaf,"A mix of wild rice with herbs and spices, ready to serve.",3.79,Food - Grains,Rice Dishes,2024-02-11 10:20:08
+476,Maple Almond Granola,Crunchy granola with maple flavor and almond pieces for breakfast.,5.49,Food - Breakfast,Granola/Cereal,2022-02-08 08:34:07
+477,Utility Cargo Pants,Practical cargo pants with lots of pockets for functionality.,54.99,Clothing - Pants,Work Pants,2024-07-14 12:23:04
+478,Black Bean Spaghetti,"High-protein pasta made from black beans, gluten-free.",3.99,Food - Pasta,Specialty Pasta,2023-01-02 19:46:23
+479,Travel Mug with Leak-Proof Lid,Stainless steel travel mug that keeps drinks hot or cold.,24.99,Kitchen,Drinkware,2023-07-29 21:52:44
+480,Spicy Kimchi,"Traditional Korean fermented vegetables, packed with flavor.",4.79,Food - Condiments,Fermented Condiments,2024-05-22 05:12:22
+481,Portable UV Sterilizer,Compact sterilizer for disinfecting small items.,19.99,Health,Health Devices,2023-04-24 07:47:29
+482,Kombucha Drink,"Refreshing and tangy fermented tea, available in various flavors.",3.49,Food - Beverages,Health Drinks,2022-08-22 11:01:41
+483,Vegetable Pizza Rolls,"Frozen pizza rolls filled with vegetables and cheese, perfect for snacks.",6.49,Food - Frozen Foods,Frozen Snacks,2024-05-04 12:38:23
+484,Travel Pillow with Memory Foam,Ergonomically designed neck pillow for comfortable travel.,29.99,Travel,Comfort Accessories,2024-07-13 11:19:12
+485,Comfy Slippers,Soft and cozy slippers for indoor wear.,29.99,Footwear,Home Footwear,2024-07-14 22:15:31
+486,Multi-Functional Rice Cooker,Electric rice cooker with multiple cooking settings for perfect rice.,49.99,Kitchen,Small Appliances,2023-11-01 11:44:46
+487,Ethically-Sourced Coffee Beans,Freshly roasted coffee beans with rich flavor.,9.99,Food - Beverages,Coffee,2023-10-22 15:47:36
+488,Reclining Camping Chair,Foldable reclining camping chair with cup holder.,49.99,Outdoor,Camping Equipment,2024-01-28 17:47:40
+489,Blue Denim Jeans,Classic fit blue jeans with a slight stretch for comfort and durability.,49.99,Clothing - Bottoms,Bottoms,2023-05-29 01:24:53
+490,Ultra-Thin Laptop Sleeve,Sleek and protective sleeve for laptops and tablets.,19.99,Accessories,Laptop Accessories,2024-11-02 10:36:55
+491,Apple Juice,"Refreshing apple juice, 100% juice with no added sugar.",3.29,Food - Beverages,Juice,2022-10-31 03:13:13
+492,Chipotle Lime Salsa,Spicy salsa with chipotle and lime for a zesty kick.,3.99,Food - Condiments,Salsas,2023-09-04 09:53:51
+493,Reusable Coffee Filter,Eco-friendly coffee filter for brewing.,10.99,Kitchen,Coffee Accessories,2022-07-31 09:51:13
+494,Car Seat Organizer,Storage solutions for keeping your car tidy and organized.,14.99,Automotive,Car Interior Accessories,2024-08-27 12:13:07
+495,Memory Card,64GB SD memory card for cameras and devices.,15.99,Storage,Storage Devices,2022-02-05 18:33:43
+496,Cinnamon Sugar Donuts,Delicious mini donuts dusted with cinnamon sugar.,4.99,Food - Bakery,Desserts,2022-02-01 08:42:44
+497,Sporty Slide Sandals,Comfortable slide sandals for lounging by the pool.,24.99,Clothing - Footwear,Casual Footwear,2023-01-22 02:04:54
+498,Chicken Fajita Kit,All ingredients included for delicious chicken fajitas.,8.99,Food - Prepared Foods,Meal Kits,2023-04-12 08:33:51
+499,DIY Candle Making Kit,Everything you need to make your own candles.,22.99,Crafts,Candle & Soap Making Supplies,2024-12-08 12:30:08
+500,Almond Flour Tortillas,"Gluten-free tortillas made from almond flour, perfect for various wraps and meals.",4.99,Food - Baking & Cooking,Baking Ingredients,2023-05-22 10:58:00
+501,Watercolor Brush Pens,Set of brush pens for colorful and creative painting.,19.99,Art Supplies,Markers & Pens,2024-05-02 03:59:08
+502,Oatmeal Raisin Cookies,Delicious cookies packed with oats and raisins.,3.49,Food - Baked Goods,Cookies,2022-08-31 00:05:39
+503,Fashionable Belt Bag,Trendy belt bag for hands-free carrying.,34.99,Accessories,Bags,2024-09-17 08:11:15
+504,Wireless HDMI Receiver,Stream HD video wirelessly from devices to TV.,49.99,Electronics,Wireless Video Transmission,2024-07-11 05:06:39
+505,Smart Scale,Wi-Fi smart scale for tracking weight and BMI.,59.99,Health,Fitness & Nutrition,2023-02-15 05:51:24
+506,Savory Italian Herbs,A blend of dried Italian herbs for cooking.,2.99,Food - Spices,Herb Blends,2023-06-12 12:33:15
+507,Foam Muscle Roller,Relieve muscle tension and soreness with this foam roller.,24.99,Fitness,Recovery Tools,2023-09-15 23:35:14
+508,Travel Luggage Scale,Digital scale to avoid overweight baggage fees.,14.99,Travel,Travel Accessories,2023-04-22 05:19:32
+509,Sliced Avocado,"Ready-to-eat avocado slices, perfect for tacos.",2.79,Food - Produce,Fresh Cut Fruits,2022-05-30 22:01:18
+510,Puffer Winter Coat,A warm and stylish puffer coat perfect for winter weather.,99.99,Clothing - Outerwear,Coats,2022-09-07 23:52:50
+511,Oven-Baked Chicken Tenders,"Crispy and juicy chicken tenders, perfect for dipping.",6.99,Food - Meat,Poultry,2024-06-08 17:45:19
+512,Toy Building Set,Creative building set for kids to spark imagination.,29.99,Toys,Building Toys,2022-11-12 22:19:28
+513,Pet Waterer with Filtration,Automatic waterer that filters and provides fresh drinking water for pets.,39.99,Pets,Pet Supplies,2024-11-18 06:19:18
+514,Ramen Noodles,Quick-cooking ramen for instant meals.,0.99,Food - Pasta,Noodles,2023-11-20 09:39:27
+515,Waterproof Rain Boots,Stay dry with these stylish waterproof rain boots.,69.99,Clothing - Footwear,Rain Footwear,2023-10-30 03:36:10
+516,Bamboo Utensil Holder,Stylish holder for organizing cooking utensils.,14.99,Kitchen,Kitchen Storage & Organization,2024-12-22 18:17:27
+517,Utility Cargo Pants,Practical cargo pants with lots of pockets for functionality.,54.99,Clothing - Pants,Work Pants,2023-09-01 06:14:56
+518,Mini Food Processor,Compact food processor for quick meal prep.,39.99,Kitchen,Food Preparation Tools,2024-10-30 22:13:51
+519,Cheddar & Bacon Potato Skins,Gourmet potato skins loaded with cheddar cheese and bacon.,7.49,Food - Frozen,Frozen Appetizers,2022-10-08 17:21:20
+520,Pasta (Linguine),"Thin, flat pasta perfect for various sauces.",1.89,Food - Pasta,Pasta,2022-07-08 08:17:28
+521,Children's Gardening Set,Fun gardening tools designed specifically for kids.,19.99,Toys,Outdoor Play Toys,2022-09-14 22:34:44
+522,Spinach Pizza Rolls,"Frozen pizza rolls stuffed with spinach and cheese, perfect for snacking.",4.99,Food - Frozen Foods,Frozen Snacks,2023-10-16 00:02:46
+523,Baked Falafel,"Crispy baked falafel balls, perfect for salads",5.49,Food - Vegetarian,Snacks,2022-11-02 16:03:05
+524,Energy Protein Bars,Nutritious bars packed with protein for energy,2.29,Food - Snacks,Healthy Snacks,2022-10-14 21:09:56
+525,Artisan Pickles,Tangy and crunchy dill pickles.,2.49,Food - Condiments,Pickles,2022-07-12 08:53:17
+526,Apricot Jam,Sweet and tangy jam made from natural apricots.,4.29,Food - Condiments,Fruit Spreads,2022-08-02 10:31:16
+527,Sweet Potato Fries,"Crispy sweet potato fries, a delicious side dish.",3.99,Food - Frozen Foods,Frozen Snacks,2022-10-10 08:31:06
+528,Magnetic Screen Door,Keep bugs out while allowing fresh air in during summer.,24.99,Outdoor,Outdoor Accessories,2024-02-29 20:20:47
+529,Essential Oil Roller Bottles,Set of roller bottles for blending and applying essential oils.,19.99,Health,Aromatherapy & Wellness,2022-10-07 21:05:13
+530,Portable Campfire,Compact campfire for grilling and warmth during camping trips.,39.99,Outdoor,Camping Equipment,2022-05-11 08:13:20
+531,Vegan Chocolate Cake Mix,Plant-based mix for a rich chocolate cake.,4.29,Food - Baking,Mixes,2023-12-03 08:22:21
+532,Puffer Winter Coat,A warm and stylish puffer coat perfect for winter weather.,99.99,Clothing - Outerwear,Coats,2024-07-30 15:22:42
+533,Fried Rice,"Pre-cooked vegetable fried rice, just heat and serve.",4.29,Food - Frozen Foods,Frozen Entrees,2024-09-14 13:18:52
+534,Solar String Lights,Eco-friendly string lights for outdoor decor.,29.99,Outdoor,Outdoor Accessories,2023-07-16 21:39:45
+535,Heavy Duty Gardening Tool Set,Comprehensive tool set for gardening enthusiasts.,49.99,Garden,Garden Tools,2024-09-30 09:18:57
+536,Puffer Winter Coat,A warm and stylish puffer coat perfect for winter weather.,99.99,Clothing - Outerwear,Coats,2023-12-30 22:50:45
+537,Peanut Butter Filled Pretzels,Salty pretzels filled with creamy peanut butter.,3.99,Food - Snacks,Savory Snacks,2022-03-02 22:20:12
+538,Travel Organizer,Compact travel organizer for accessories and toiletries.,22.99,Travel,Travel Accessories,2024-05-23 11:33:40
+539,Mayonnaise,"Creamy mayonnaise, perfect for salads and sandwiches.",3.29,Food - Condiments,Sauces,2022-02-18 02:33:07
+540,Spicy Tuna Rolls,"The perfect seafood snack, ready to eat and delicious.",6.49,Food - Seafood,Sushi,2023-10-16 22:40:58
+541,Running Shorts,Lightweight and breathable running shorts for your workouts.,34.99,Clothing - Activewear,Running Shorts,2024-03-16 10:19:04
+542,Personal Blender with Cups,Compact blender that comes with travel cups for smoothies.,34.99,Kitchen,Blenders & Juicers,2024-07-31 18:23:00
+543,Hair Dryer,Compact hair dryer with multiple heat settings.,39.99,Beauty,Hair Care Tools,2023-06-30 20:19:36
+544,Vanilla Bean Greek Yogurt,Smooth Greek yogurt infused with vanilla bean flavor.,1.99,Food - Dairy,Flavored Yogurt,2022-07-27 17:12:52
+545,Dried Fruit Medley,A delightful mix of dried fruits for trail mix or snacks.,5.49,Food - Snacks,Sweet Snacks,2023-05-26 09:28:25
+546,Tortilla Chips,"Crispy tortilla chips, perfect for dipping.",2.99,Food - Snacks,Chips and Crisps,2024-03-16 18:32:04
+547,Vegetable Stir-Fry Sauce,Savory sauce for vegetable and meat stir-fries.,3.49,Food - Sauces,Asian Sauces,2023-09-14 07:58:27
+548,Set of Silicone Baking Molds,Flexible molds perfect for baking cakes and pastries.,15.99,Kitchen,Baking Accessories,2024-10-02 20:37:08
+549,Adjustable Garden Rake,Heavy-duty rake with adjustable width for different gardening needs.,22.99,Garden,Garden Tools,2024-02-03 06:49:45
+550,Pasta Sauce Mix,Just add water for a quick pasta sauce.,1.29,Food - Sauces,Dry Sauces,2023-05-23 08:47:20
+551,Creamy Garlic Mashed Potatoes,Rich and buttery mashed potatoes with roasted garlic.,3.99,Food - Sides,Potatoes,2024-06-01 08:23:16
+552,Vegetarian Pizza,Frozen pizza loaded with vegetables and cheese.,5.49,Food - Frozen Foods,Frozen Vegetarian Meals,2022-10-27 07:37:56
+553,Vegetable Medley,Mixed fresh vegetables for stir-frying or roasting.,2.99,Food - Produce,Mixed Vegetables,2023-07-29 23:03:25
+554,Body Pillow Case,Soft and breathable pillowcase for body pillows.,14.99,Home,Bedding & Linens,2023-11-26 09:31:04
+555,Hair Dryer,Compact hair dryer with multiple heat settings.,39.99,Beauty,Hair Care Tools,2024-12-23 08:01:43
+556,Heart-Shaped Baking Molds,Love-themed molds for creating desserts and treats.,10.99,Kitchen,Cookware,2024-12-19 01:08:24
+557,Cucumber Lime Sparkling Water,Refreshing sparkling water with cucumber and lime flavor.,1.49,Food - Beverages,Sparkling Beverages,2022-03-21 19:16:02
+558,Organic Vanilla Bean Ice Cream,"Creamy ice cream made with real vanilla beans, perfect for desserts.",5.99,Food - Frozen Desserts,Ice Cream,2023-10-10 15:40:46
+559,Eco-Friendly Yoga Mat,Made from biodegradable materials for eco-conscious yogis.,39.99,Fitness,Sustainable Fitness Equipment,2022-06-24 00:58:09
+560,Organic Coconut Sugar,"A natural sweetener made from coconut sap, a healthier alternative to sugar.",4.19,Food - Baking Goods,Baking Ingredients,2023-06-22 02:18:34
+561,Spicy Avocado Salsa,"A zesty salsa made from ripe avocados, tomatoes, onions, and jalapeños, great for dipping or topping.",4.49,Food - Condiments,Salsas,2024-09-24 07:32:59
+562,Customizable Name Plate,Personalized nameplate for offices or homes.,19.99,Office,Office Supplies,2022-11-13 07:36:23
+563,Wild Rice Pilaf,"A mix of wild rice with herbs and spices, ready to serve.",3.79,Food - Grains,Rice Dishes,2023-06-17 13:35:56
+564,Sweet Potato & Kale Hash,"Savory hash made with sweet potatoes and kale, a perfect side dish.",5.49,Food - Prepared Foods,Vegetarian Meals,2022-03-06 22:38:50
+565,Soft Plush Throw Blanket,Cozy throw blanket perfect for chilly evenings.,29.99,Home,Bedding & Linens,2023-03-06 05:06:27
+566,Lightweight Workout Tank,Breathable tank top perfect for workouts or casual wear.,29.99,Clothing - Activewear,Tanks & Sleeveless Tops,2022-05-10 12:01:54
+567,Chili Beans (canned),"Canned beans with chili sauce, perfect for chili dishes.",1.69,Food - Canned Goods,Canned Vegetables,2024-05-30 03:17:22
+568,Pepperoni Pizza Rolls,"Savory pizza rolls filled with pepperoni and cheese, ready to bake and enjoy in minutes.",6.99,Food - Snacks,Savory Snacks,2023-08-01 15:46:44
+569,Veggie Lovers Pizza,Frozen pizza loaded with fresh vegetables and mozzarella cheese.,8.99,Food - Frozen Foods,Frozen Pizza,2024-04-04 23:36:28
+570,Silicone Stretch Lids,Reusable silicone lids for covering food in bowls and storage containers.,14.99,Kitchen,Food Storage Solutions,2024-01-17 10:43:57
+571,Andouille Sausage,Spicy and smoky sausage great for grilling.,5.49,Food - Meat,Processed Meats,2022-03-23 00:20:30
+572,Tuscan Bean Soup,A hearty mix of beans in a flavorful tomato broth.,2.49,Food - Canned Goods,Soups & Broths,2023-03-04 12:22:47
+573,Lightweight Rain Jacket,"Water-resistant jacket ideal for outdoor activities, featuring a packable design.",79.99,Clothing - Outerwear,Outerwear,2022-05-28 01:16:30
+574,Sous Vide Cooker,Precision cooker for perfect sous vide cooking.,79.99,Kitchen,Cooking Appliances,2024-03-18 03:42:55
+575,LED Christmas Lights,Eco-friendly LED lights for festive decorations.,29.99,Home,Seasonal Home Decor,2023-03-10 03:32:24
+576,Vegan Protein Powder,Plant-based protein powder for post-workout recovery.,34.99,Health,Fitness & Nutrition,2022-06-18 04:37:42
+577,Organic Ramen Noodles,Quick-cooking ramen noodles made with organic wheat.,2.89,Food - Pasta,Noodles,2023-10-24 11:26:59
+578,Electric Hot Water Dispenser,Instant hot water dispenser for tea and cooking.,59.99,Kitchen,Small Appliances,2024-01-04 10:49:36
+579,Organic Sweet Potatoes,"Fresh and organic sweet potatoes, ideal for roasting.",1.99,Food - Produce,Vegetables,2022-02-10 06:56:50
+580,Travel Yoga Mat,Lightweight yoga mat for practicing on the go.,34.99,Fitness,Yoga Equipment,2022-08-14 21:13:06
+581,Memory Foam Mattress Topper,3-inch memory foam mattress topper for added comfort.,109.99,Home,Bedding & Linens,2022-09-02 07:23:58
+582,Gluten-Free Biscuits,Fluffy biscuits made without gluten,3.79,Food - Baking,Baking Ingredients,2023-10-03 22:54:37
+583,Slim Fit Chinos,Comfortable slim fit chinos for a polished look.,54.99,Clothing - Pants,Casual Pants,2022-05-04 09:24:49
+584,Creative Puzzle Game,Challenging and fun puzzle game for all ages.,19.99,Toys,Educational Toys,2023-04-22 00:03:50
+585,Carrot and Celery Sticks,Fresh pre-cut carrot and celery sticks for easy snacking.,2.99,Food - Produce,Fresh Vegetables,2023-05-28 00:05:32
+586,Pasta Maker,Manual pasta maker for homemade pasta.,39,Kitchen,Small Appliances,2023-06-18 14:25:44
+587,Portable Massage Table,Folding massage table for professional or home use.,199.99,Health,Massage Therapy,2024-10-02 18:52:55
+588,Magnetic Spice Jars,Convenient magnetic jars for easy spice storage.,24.99,Kitchen,Kitchen Storage & Organization,2024-10-08 04:18:54
+589,Asian Stir-Fry Vegetables,Frozen mix of colorful stir-fry veggies.,2.99,Food - Frozen Foods,Frozen Vegetables,2022-11-21 01:05:29
+590,High-Speed Hand Blender,Powerful hand blender for soups and smoothies.,39.99,Kitchen,Blenders & Juicers,2024-09-10 00:14:59
+591,Mini Electric Kettle,Quick boiling kettle for small kitchens and dorms.,29.99,Kitchen,Small Appliances,2022-07-15 16:14:42
+592,Cinnamon Sugar Mix,Sweet mixture of cinnamon and sugar for sprinkling.,1.49,Food - Baking,Baking Ingredients,2024-01-02 02:23:27
+593,Sushi Rice,Short-grain sushi rice for perfect rolls.,3.99,Food - Grains,Specialty Rice,2024-12-01 13:09:21
+594,Memory Foam Pillow,Ergonomic memory foam pillow for better sleep.,39.99,Home,Bedding & Linens,2023-09-29 22:23:32
+595,Pasta Salad Kit,All-in-one kit for making pasta salad easily.,5.99,Food - Prepared Foods,Salads,2022-05-31 16:19:41
+596,Chocolate Mint Thins,Mint-flavored chocolate candies for a refreshing treat.,2.99,Food - Snacks,Candy,2024-10-21 02:48:07
+597,Buffalo Stilton Cheese,Spicy blue cheese with a hint of buffalo flavor.,8.99,Food - Cheese,Specialty Cheeses,2024-03-20 20:37:09
+598,Pet Grooming Gloves,Gentle grooming gloves for shedding pets.,9.99,Pets,Grooming Supplies,2022-04-21 04:17:24
+599,Couscous Mix,"Fluffy couscous that cooks in just minutes, perfect as a side.",2.49,Food - Grains,Pasta & Couscous,2022-12-06 10:00:18
+600,Pistachios,"Roasted pistachios, a healthy and tasty snack.",6.99,Food - Nuts,Nuts,2022-05-26 05:53:10
+601,Cranberry Orange Juice,Refreshing juice blend of cranberries and oranges.,2.49,Food - Beverages,Juice,2023-12-28 07:10:38
+602,Wireless Charging Station,Charge multiple devices with this sleek charging station.,39.99,Electronics,Mobile Accessories,2023-10-05 11:21:42
+603,Wall Decals for Kids,Fun and colorful wall decals for children's rooms.,24.99,Home,Home Decor,2023-08-07 18:00:05
+604,Oven Mitts,Silicone oven mitts for safe handling of hot cookware.,15.99,Kitchen,Cookware Accessories,2023-11-20 00:04:15
+605,Zesty Garlic Marinade,"A tangy marinade for meats and veggies, packed with garlic flavor.",4.49,Food - Condiments,Marinades and Sauces,2022-11-30 01:50:08
+606,Self-Cleaning Water Bottle,Water bottle with built-in UV-C light for self-cleaning.,49.99,Fitness,Hydration Gear,2022-05-24 17:37:54
+607,Classic Caesar Dressing,Rich and creamy Caesar dressing for salads and wraps.,3.49,Food - Condiments,Dressing,2024-02-20 16:31:56
+608,Lemon Zest Olive Oil,High-quality olive oil infused with fresh lemon zest.,8.99,Food - Oils & Vinegars,Oils,2024-01-20 01:59:00
+609,Spinach and Cheese Stuffed Shells,Delicious pasta shells filled with spinach and cheese,5.99,Food - Frozen Meals,Frozen Pasta Dishes,2022-02-28 18:17:12
+610,Smartphone Gimbal,Stabilizing gimbal for smooth video recording.,89.99,Electronics,Camera Accessories,2022-01-10 11:11:39
+611,Trainers with Mesh Inserts,Comfortable trainers with mesh inserts for breathability.,69.99,Clothing - Footwear,Athletic Footwear,2024-11-25 03:59:47
+612,Spicy Garlic Edamame,"Steamed edamame tossed in a spicy garlic sauce, great for snacking.",3.99,Food - Snacks,Savory Snacks,2023-06-29 04:27:54
+613,Organic Whole Grain Oats,Whole grain oats that are perfect for breakfast or baking.,2.49,Food - Breakfast,Breakfast Cereals,2022-06-09 20:26:14
+614,Kids' Building Blocks,Colorful building blocks for creative play.,19.99,Toys,Building Toys,2022-03-15 04:46:24
+615,LED Desk Light,Adjustable LED desk light with brightness settings.,34.99,Home,Lighting & Lamps,2023-10-20 05:24:51
+616,Instant Mashed Potatoes,Quick and easy side dish with buttery flavor.,1.79,Food - Sides,Potatoes,2024-11-11 02:15:43
+617,Chilli Lime Corn on the Cob,Corn on the cob seasoned with chili and lime for a spicy kick.,1.99,Food - Vegetable,Vegetable Snacks,2022-07-11 04:58:10
+618,Chino Shorts,Classic chino shorts in a versatile color for summer adventures.,34.99,Clothing - Bottoms,Bottoms,2022-08-11 08:50:52
+619,Fitness Mat,Thick and durable mat for workouts and yoga.,49.99,Fitness,Fitness Accessories,2022-09-26 08:53:10
+620,Caramelized Onion Dip Mix,A mix to create a delicious onion dip for parties or snacking.,2.29,Food - Snacks,Dips and Spreads,2024-01-31 04:39:04
+621,Portable Hammock,Lightweight hammock for easy setup anywhere.,27.99,Outdoor,Camping Equipment,2023-09-26 21:15:19
+622,White Rice,"Plain white rice, a staple for any meal.",1.49,Food - Grains,Rice,2022-06-02 22:24:21
+623,Sliced Provolone Cheese,Mild cheese great for sandwiches.,3.99,Food - Dairy,Cheese,2023-12-29 07:50:26
+624,Cucumber Relish,"Sweet relish made from cucumbers, perfect for sandwiches.",3.39,Food - Condiments,Pickles,2024-10-13 02:05:39
+625,Digital Thermostat,Programmable digital thermostat for home heating.,59.99,Home,Smart Home & Security,2023-10-15 06:04:28
+626,Flavored Popcorn Mix,Popcorn tossed with sweet or savory flavors for a tasty snack.,2.99,Food - Snacks,Gourmet Snacks,2023-02-07 18:08:43
+627,Graphic Print Leggings,"Trendy leggings with a unique graphic print, versatile for workouts and casual wear.",29.99,Clothing - Activewear,Leggings,2022-03-03 06:33:25
+628,Apple Juice,"Refreshing apple juice, 100% juice with no added sugar.",3.29,Food - Beverages,Juice,2022-09-17 22:40:27
+629,Digital Wireless Meat Thermometer,Bluetooth thermometer that alerts you when your meat is done.,39.99,Kitchen,Cooking Tools & Utensils,2024-03-06 00:52:30
+630,Electric Kettle with Temperature Control,Electric kettle that offers precise temperature settings.,49.99,Kitchen,Coffee Equipment,2023-04-21 12:13:07
+631,Biodegradable Phone Case,Eco-friendly phone case designed to decompose safely.,23.99,Accessories,Eco-Friendly Accessories,2024-10-06 11:59:19
+632,Sweet Corn,"Tender sweet corn kernels, ready to eat or add to dishes.",1.5,Food - Canned Goods,Canned Vegetables,2023-08-05 23:53:19
+633,Vegetable Stir Fry Mix,A mix of fresh vegetables for quick stir-fries.,3.29,Food - Fresh Produce,Vegetable Mixes,2022-12-10 11:59:13
+634,Honey BBQ Riblets,"Tender riblets coated in a honey barbecue glaze, perfect for grilling or baking.",12.99,Food - Meat,Barbecue & Grilled Meats,2023-09-21 21:05:38
+635,Fleece Lined Leggings,Comfortable and warm leggings perfect for colder weather.,29.99,Clothing,Activewear,2022-10-13 17:46:21
+636,Jennifer's Amazing Lip Balm Kit,DIY kit to make your own lip balms in various flavors.,22.99,Beauty,Lip Care,2022-04-02 22:08:02
+637,Maple Almond Yogurt,Creamy yogurt made with maple and almond flavors.,1.89,Food - Dairy,Flavored Yogurt,2024-03-30 13:51:04
+638,Mesh Laundry Bags Set,Laundry bags perfect for delicates and organizing clothes.,12.99,Home,Home Organization,2023-09-24 14:30:12
+639,Pesto Pasta Salad,Cold pasta salad tossed with pesto and fresh vegetables.,4.99,Food - Prepared Foods,Salads,2022-05-02 10:08:35
+640,Peach Green Tea,"Refreshing green tea infused with peach, perfect for a hot day.",3.49,Food - Beverages,Tea,2022-02-22 13:05:29
+641,Crew Neck Sweater,"A comfortable crew neck sweater, great for all seasons.",39.99,Clothing - Sweaters,Sweaters,2022-06-11 22:56:37
+642,Sunflower Seeds,Salted sunflower seeds perfect for snacking.,2.99,Food - Nuts,Seeds & Nuts,2022-04-05 05:48:23
+643,Classic Watch,Timeless analog watch with a leather strap.,99.99,Accessories,Watches,2022-10-02 04:29:47
+644,Organic Almond Flour,Finely ground almonds for baking or cooking,6.99,Food - Baking,Flours & Meals,2023-10-27 11:27:23
+645,Frozen Berry Medley,"A mix of strawberries, blueberries, and raspberries, great for smoothies or desserts.",5.49,Food - Frozen Foods,Frozen Fruits,2022-08-11 18:57:32
+646,Pumpkin Spice Cookies,Delicious cookies flavored with pumpkin and spices.,3.29,Food - Bakery,Seasonal Items,2023-04-01 16:10:15
+647,Fitness Tracker with Heart Rate Monitor,Wearable device to track fitness activities and heart rate.,59.99,Fitness,Wearable Technology,2022-02-25 13:20:52
+648,Mango Sticky Rice Dessert,Sweetened sticky rice served with fresh mango and coconut sauce.,4.5,Food - Frozen Desserts,Asian Desserts,2024-08-25 17:40:44
+649,Casual Long Cardigan,A cozy long cardigan designed for layering in any season.,45.99,Clothing - Outerwear,Knitwear,2024-08-30 02:38:42
+650,Electric Hot Pot,Compact electric pot for hot pot dining at home.,49.99,Kitchen,Cookware,2024-09-25 18:53:22
+651,Puffed Rice Cake,Low-calorie rice cake for snacks.,2.49,Food - Snacks,Savory Snacks,2023-02-27 05:19:44
+652,Decorative Throw Blanket,Soft throw blanket for cozy home decor.,39.99,Home,Bedding & Linens,2022-02-16 06:45:47
+653,Veggie Burger Patties,Delicious veggie burger patties for grilling or frying.,5.99,Food - Meat Substitutes,Plant-Based Proteins,2023-02-01 12:05:55
+654,Wireless Security System,Comprehensive camera and alert system for home security.,299.99,Home Security,Smart Security,2024-09-09 13:44:11
+655,Fresh Basil,"Aromatic fresh basil, perfect for Italian cooking.",1.99,Food - Produce,Herbs,2023-06-09 14:47:03
+656,Lentil Soup,"Flavorful lentil soup, perfect for a quick meal.",2.49,Food - Canned Goods,Soups & Broths,2024-05-01 06:57:08
+657,Pet Hair Vacuum Attachment,Special attachment for vacuum cleaners to remove pet hair easily.,14.99,Pets,Grooming Supplies,2023-11-03 11:29:43
+658,Teriyaki Salmon Fillets,"Frozen salmon fillets marinated in teriyaki sauce, ready to grill or bake.",9.99,Food - Seafood,Prepared Seafood,2024-08-22 13:27:20
+659,Pet Bed,Comfortable pet bed for small to medium-sized dogs.,39.99,Pets,Pet Accessories,2024-02-11 04:14:51
+660,Garlic Parmesan Roasted Potatoes,Oven-roasted potatoes tossed in garlic and parmesan cheese seasoning.,3.99,Food - Sides,Vegetable Sides,2023-05-19 23:00:29
+661,Sports Windbreaker,Lightweight windbreaker for outdoor activities.,44.99,Clothing - Outerwear,Activewear Jackets,2023-11-22 11:21:04
+662,Cocktail Shaker Set,"Bartender kit with shaker, jigger, and strainer.",29.99,Kitchen,Barware,2024-07-14 18:20:25
+663,Almond Flour Pancake Mix,Gluten-free pancake mix made with almond flour.,5.99,Food - Baking,Mixes,2024-02-14 10:59:51
+664,Sweet Potato Chips,"Deliciously crunchy sweet potato chips, seasoned to perfection.",2.99,Food - Snacks,Savory Snacks,2023-12-16 13:00:08
+665,Home Karaoke System,Complete karaoke system with microphones and speakers.,129.99,Audio,Karaoke Equipment,2024-04-21 05:10:30
+666,Cranberry Orange Juice,Refreshing juice blend of cranberries and oranges.,2.49,Food - Beverages,Juice,2024-01-15 21:11:26
+667,Herb-Infused Olive Oil,Premium olive oil infused with herbs for enhanced flavor.,8.99,Food - Oils,Oils,2022-01-09 11:12:23
+668,Frozen Pizza,Delicious frozen pizza with a variety of toppings.,7.99,Food - Frozen Foods,Frozen Meals,2023-06-02 04:03:30
+669,Greek Yogurt,Creamy Greek yogurt packed with protein and probiotics.,1.99,Food - Dairy,Yogurt,2024-11-22 20:07:21
+670,Adjustable Height Standing Desk Converter,Convert your desk to a standing desk easily.,89.99,Office,Furniture,2023-01-16 06:27:08
+671,Himalayan Salt Grinder,"Natural pink salt, perfect for seasoning.",4.99,Food - Spices,Salt & Seasoning,2024-01-02 15:52:25
+672,Sweet Pea Hummus,Creamy hummus made with sweet peas and tahini.,4.29,Food - Dips,Vegetable Dips,2024-10-05 08:04:54
+673,Maple Almond Butter,Creamy almond butter sweetened with maple syrup for a delicious spread.,5.49,Food - Nut Butters,Nut Butters,2022-11-23 23:38:46
+674,Arcade Game Machine,Retro arcade machine for classic gaming.,299.99,Gaming,Arcade Machines & Cabinets,2023-03-21 00:44:29
+675,Peach Slices in Syrup,"Sweet and tender peach slices preserved in syrup, great for desserts.",2.59,Food - Canned Goods,Canned Fruits,2023-12-20 02:26:57
+676,Savory Italian Herbs,A blend of dried Italian herbs for cooking.,2.99,Food - Spices,Herb Blends,2023-05-14 19:26:21
+677,Peanut Butter Banana Smoothie Mix,"Smoothie mix combining peanut butter and banana, great for a quick breakfast.",4.49,Food - Beverages,Smoothies,2022-07-09 10:43:49
+678,Lentil Soup (canned),Hearty lentil soup for a quick meal.,1.99,Food - Canned Goods,Soups & Broths,2022-02-27 11:17:39
+679,Mobile Workbench,Sturdy mobile workbench with storage options.,199.99,Tools,Workbenches,2024-06-13 08:15:44
+680,Inflatable Party Cooler,Fun inflatable cooler to keep drinks cold at parties.,19.99,Outdoor,Outdoor Accessories,2022-07-28 11:54:29
+681,Sporty Cap,Stylish cap to complete your athletic look.,15.99,Clothing - Accessories,Headwear,2023-01-17 19:43:07
+682,Non-Stick Grill Pan,Heavy-duty grill pan for indoor grilling.,39.99,Kitchen,Cookware,2024-04-08 11:06:00
+683,Vegetable Broth,Rich vegetable broth for soups and stews.,2.29,Food - Canned Goods,Soups & Broths,2024-07-12 06:50:31
+684,Mini Air Purifier,Battery-operated air purifier for small spaces.,49.99,Health,Health Devices,2023-09-15 01:58:08
+685,Ski Goggles,Anti-fog ski goggles for winter sports.,49.99,Sports,Snow Sports,2023-09-29 02:32:34
+686,Sliced Cucumbers,"Freshly sliced cucumbers, great for salads or snacking.",1.29,Food - Produce,Fresh Cut Vegetables,2023-02-02 20:00:05
+687,Self-Inflating Camping Mattress,Comfortable camping mattress that inflates automatically.,49.99,Outdoor,Camping Equipment,2023-06-11 12:29:11
+688,Rolling Cooler,Wheeled cooler for transporting drinks and snacks.,59.99,Outdoor,Outdoor Accessories,2022-10-25 11:01:02
+689,Hand Crank Blender,Manual blender for smoothies and mixing ingredients on the go.,18.99,Kitchen,Small Appliances,2022-07-13 14:04:51
+690,Classic Caesar Dressing,Rich and creamy Caesar dressing for salads and wraps.,3.49,Food - Condiments,Dressing,2023-07-10 15:05:29
+691,Roasted Red Pepper Hummus,A creamy and flavorful hummus made with roasted red peppers.,3.49,Food - Dips,Vegetable Dips,2022-04-21 19:18:39
+692,Herbal Garden Starter Kit,Indoor gardening kit with herbs and pots.,24.99,Garden,Gardening Kits,2023-03-15 05:47:17
+693,Eco-Friendly Notepad,Notepad made from recycled paper for sustainable note-taking.,8.99,Office,Sustainable Stationery,2023-08-17 14:58:53
+694,Thai Coconut Curry Sauce,A rich coconut curry sauce perfect for simmering vegetables or meats.,3.99,Food - Condiments,Marinades and Sauces,2023-07-11 06:44:24
+695,Beef Stroganoff Meal Kit,Complete meal kit with everything needed to make beef stroganoff in under 30 minutes.,12.99,Food - Frozen Meals,Frozen Dinner Kits,2023-09-01 10:12:24
+696,Stuffed Bell Peppers,Bell peppers stuffed with rice and vegetables,5.99,Food - Frozen Meals,Frozen Vegetarian Meals,2024-06-19 01:24:12
+697,Stainless Steel BBQ Grill Set,Essential tools for outdoor barbecues including tongs and spatula.,49.99,Outdoor,Grilling Accessories,2023-10-22 20:43:47
+698,Travel Size Toiletry Bottles,Leak-proof bottles for travel-sized toiletries.,9.99,Travel,Travel Accessories,2022-11-19 11:45:33
+699,Sliced Provolone Cheese,Mild cheese great for sandwiches.,3.99,Food - Dairy,Cheese,2023-08-11 16:15:25
+700,Gluten-Free Bread,Soft and tasty gluten-free sandwich bread.,5.49,Food - Bakery,Breads,2022-03-26 07:11:13
+701,Garden Tool Set,Complete set of gardening tools for all your needs.,34.99,Garden,Garden Tools,2024-04-22 21:46:44
+702,Portable Solar Generator,Eco-friendly generator for outdoor adventures.,399.99,Outdoor,Outdoor Accessories,2023-12-23 13:38:56
+703,Whole Wheat Bread,"Freshly baked whole wheat bread, rich in fiber.",2.49,Food - Bakery,Breads,2024-05-23 02:38:07
+704,Repair Tool Set for Home Improvement,Small toolkit with essentials for home repairs.,29.99,Tools,Hand Tools,2022-08-06 02:41:47
+705,Dog Collar,Adjustable dog collar with personalized tags.,15.99,Pets,Dog Accessories,2022-06-22 00:51:50
+706,Energy Protein Bars,Nutritious bars packed with protein for energy,2.29,Food - Snacks,Healthy Snacks,2023-08-09 18:03:17
+707,Lemon Basil Pasta Sauce,A tangy sauce that combines lemon zest and basil for a refreshing flavor.,4.99,Food - Sauces,Pasta Sauces,2022-04-09 04:50:42
+708,Thyme,"Fresh thyme, perfect for seasoning dishes.",2.49,Food - Fresh Produce,Vegetables,2024-09-22 17:08:04
+709,Wooden Puzzle Game,Classic wooden puzzle game for kids and adults.,14.99,Toys,Puzzles,2023-05-25 07:18:51
+710,Whipped Cream Cheese,"Light and fluffy cream cheese, perfect for bagels or cooking.",2.99,Food - Dairy,Dairy Spreads,2024-03-08 10:42:41
+711,Ginger Snaps,Spicy ginger cookies that are crunchy and delicious.,2.79,Food - Confectionery,Cookies & Biscuits,2022-05-03 08:06:46
+712,Vegan Caesar Dressing,"Creamy vegan dressing made with cashews, perfect for salads.",3.99,Food - Condiments,Dressing,2022-05-13 16:02:45
+713,Measuring Cups Set,Stackable measuring cups made from stainless steel.,19.99,Kitchen,Baking Accessories,2022-11-25 18:28:16
+714,Manual Coffee Grinder,Compact coffee grinder for fresh ground coffee beans.,22.99,Kitchen,Coffee Equipment,2022-07-24 21:12:35
+715,Ground Turkey,"Lean and versatile ground turkey, perfect for various dishes.",5.49,Food - Meat,Poultry,2022-06-08 23:20:50
+716,Dried Mango Slices,"Sweet and chewy dried mango slices, perfect for snacking.",3.49,Food - Snacks,Dried Fruits,2024-10-07 03:34:45
+717,Paint By Numbers Kit,Relaxing paint kit with pre-printed canvas for painting.,24.99,Art Supplies,Painting Kits,2023-05-29 13:06:16
+718,Cauliflower Pizza Crust,Healthy pizza crust made from cauliflower,5.99,Food - Frozen Foods,Frozen Pizza Crusts,2023-05-17 06:10:08
+719,Roasted Garlic Aioli,Flavored aioli made with roasted garlic,3.79,Food - Condiments,Dips,2023-07-12 01:00:15
+720,Portable Grill Cover,Durable cover to protect your grill from the elements.,24.99,Outdoor,Grilling Accessories,2023-03-26 04:07:10
+721,LED Flashing Pet Collar,Safety collar with flashing lights for pets during night walks.,14.99,Pets,Pet Accessories,2024-03-06 18:02:35
+722,Beef Chili,"Hearty beef chili, ready to heat and eat.",4.5,Food - Canned Goods,Soups & Broths,2023-12-15 09:15:13
+723,Inflatable Pool Float,Fun inflatable float for lounging in the pool or beach.,29.99,Outdoor,Outdoor Recreation,2022-06-17 12:48:05
+724,Classic BBQ Sauce,Smoky and sweet BBQ sauce for grilling and dipping.,2.79,Food - Condiments,BBQ Sauces,2023-07-22 18:20:51
+725,Rice Pudding,Creamy dessert made with rice and cinnamon.,2.29,Food - Desserts,Dairy Desserts,2022-08-23 17:40:11
+726,Crispy Onion Rings,"Frozen onion rings, crispy and ready to bake.",4.29,Food - Frozen Foods,Frozen Appetizers,2022-12-29 07:01:16
+727,Personalized Keychain,Custom keychain with engraved text.,10.99,Accessories,Custom Accessories,2023-05-30 03:12:25
+728,Ergonomic Mouse Pad with Wrist Support,Comfortable mouse pad designed to reduce wrist strain.,14.99,Office,Office Accessories,2023-03-21 06:48:36
+729,Chocolate Peanut Butter Cups,Delicious dark chocolate cups filled with creamy peanut butter.,2.29,Food - Snacks,Candy,2024-01-08 05:28:26
+730,Miso Dressing,Flavorful dressing made with miso paste,3.49,Food - Dressings,Dressings,2024-06-05 11:43:54
+731,Electric Heat Press Machine,Ideal for creating custom designs on t-shirts and fabrics.,99.99,Crafts,Craft Supplies,2022-02-26 09:47:31
+732,Cranberry Pecan Granola,Crunchy granola with cranberries and pecans.,3.99,Food - Breakfast Foods,Granola and Muesli,2022-06-22 06:33:58
+733,Savory Breakfast Sausage,"Frozen sausage patties made with herbs and spices, perfect for breakfast sandwiches.",6.49,Food - Meats,Breakfast Meats,2024-01-12 20:56:46
+734,Weighted Jump Rope with Counter,Jump rope that counts your jumps for tracking workouts.,14.99,Fitness,Cardio Equipment,2023-04-25 02:25:31
+735,Smartphone Photography Tripod,Lightweight tripod designed for smartphone photography.,29.99,Electronics,Camera Accessories,2024-03-05 10:15:17
+736,Cherry Almond Protein Bar,"Nutritious protein bar with cherry and almond flavor, great for on-the-go.",1.99,Food - Snacks,Protein Snacks,2022-03-10 07:23:37
+737,Chipotle Sauce,Spicy sauce made with chipotle peppers,3.29,Food - Condiments,Spicy Sauces,2024-04-15 20:34:07
+738,Organic Almonds,"Crunchy and nutritious almonds, perfect for snacking.",8.99,Food - Nuts,Nut Snacks,2023-05-28 06:24:56
+739,Electric Stir Fry Pan,Large stir fry pan with non-stick surface.,49.99,Kitchen,Cooking Appliances,2022-11-18 11:12:10
+740,Car Vacuum,Portable car vacuum cleaner with strong suction.,49.99,Automotive,Car Cleaning,2022-11-14 00:04:18
+741,Tailored Blazer,Sharp tailored blazer perfect for office wear and professional events.,99.99,Clothing - Outerwear,Jackets,2024-10-18 07:00:09
+742,Guitar Tuner,Clip-on guitar tuner with LCD display.,19.99,Music,Accessories,2024-10-22 20:36:36
+743,Trail Mix (Deluxe),"A delightful mix of nuts, fruit, and chocolate.",4.59,Food - Snacks,Nuts and Trail Mix,2024-05-09 11:14:44
+744,Buffalo Style Cauliflower Bites,"Frozen cauliflower bites coated in spicy buffalo sauce, ready to bake and enjoy as an appetizer.",5.49,Food - Frozen Vegetables,Frozen Veggie Snacks,2024-12-27 09:16:36
+745,Sporty Leggings,Functional leggings designed for maximum comfort during workouts.,39.99,Clothing - Activewear,Fitness Apparel,2024-03-07 01:03:49
+746,Kids' Learning Tablet,Educational tablet designed for preschool-age children.,129.99,Electronics,Tablets for Kids,2022-06-08 02:31:15
+747,Cauliflower Gnocchi,"Soft and pillowy gnocchi made from cauliflower, perfect with sauce.",3.59,Food - Frozen Foods,Frozen Vegetarian Meals,2023-09-05 17:52:54
+748,Induction Cooktop,Portable induction cooktop for quick heating.,89.99,Kitchen,Cooking Appliances,2023-03-12 12:39:01
+749,Sweet Potato Noodles,"Pasta alternative made from sweet potatoes, gluten-free and rich in flavor.",3.79,Food - Pasta,Specialty Pasta,2023-12-04 09:26:13
+750,Pet Safety Belt for Car,Seat belt attachment to keep dogs safe during car rides.,14.99,Pets,Travel Accessories,2024-01-08 17:34:51
+751,Pecan Pie Filling,Sweet and nutty filling for delicious homemade pecan pie.,3.99,Food - Baking Goods,Desserts,2024-08-25 09:09:31
+752,Weighted Blanket for Adults,A calming blanket that provides gentle pressure for relaxation.,59.99,Health,Sleep & Relaxation,2022-07-25 04:53:56
+753,Handheld Garment Steamer,Quick and easy way to remove wrinkles from clothes.,34.99,Home,Home Appliances,2022-06-02 15:42:30
+754,Basil-infused Olive Oil,Extra virgin olive oil infused with fresh basil.,6.99,Food - Cooking Oil,Infused Oils,2023-07-18 02:30:48
+755,Coconut Cream,"Rich cream extracted from coconut milk, ideal for desserts.",2.99,Food - Baking & Cooking,Baking Ingredients,2023-06-07 12:06:03
+756,Tailored Blazer,Sharp tailored blazer perfect for office wear and professional events.,99.99,Clothing - Outerwear,Jackets,2023-02-11 19:00:32
+757,Window Blinds,Adjustable window blinds for privacy and light control.,59.99,Home,Home Decor,2022-12-22 16:46:36
+758,Maple Almond Yogurt,Creamy yogurt made with maple and almond flavors.,1.89,Food - Dairy,Flavored Yogurt,2024-01-07 04:30:04
+759,Canvas Wall Art,Stylish wall art to enhance home decor.,39.99,Home,Decorative Wall Art & Accessories,2024-11-23 05:12:18
+760,Winter Insulated Jacket,Warm and stylish jacket for cold weather.,89.99,Clothing,Outerwear,2024-03-31 04:05:55
+761,Camping Tarp,Durable tarp for outdoor camping and protection.,32.99,Outdoor,Camping Equipment,2024-10-04 10:04:45
+762,Chili Powder,Spicy chili powder to add heat to dishes.,2.09,Food - Spices,Seasoning Blends,2022-07-25 04:46:56
+763,Honey Sesame Cashews,Roasted cashews coated in honey and sesame seeds for a sweet treat.,4.49,Food - Snacks,Dried Fruits,2022-07-15 16:49:28
+764,Pomegranate Juice,"Fresh pomegranate juice, rich in antioxidants.",4.49,Food - Beverages,Juice,2022-03-06 01:56:07
+765,Watering Can with Nozzle,Stylish watering can for plants with easy pouring nozzle.,19.99,Garden,Garden Tools,2024-03-01 01:40:08
+766,Wireless Mouse,Ergonomic wireless mouse with adjustable DPI.,25.99,Electronics,Computer Accessories,2024-10-11 01:17:09
+767,Honey Mustard Dip,Sweet and tangy honey mustard dip for snacks.,3.29,Food - Condiments,Dips & Spreads,2024-12-22 11:18:16
+768,Plaid Flannel Shirt,"Soft flannel shirt with a timeless plaid pattern, perfect for layering.",29.99,Clothing - Tops,Shirts,2024-02-19 02:58:02
+769,Whipped Cream Cheese,"Light and fluffy cream cheese, perfect for bagels or cooking.",2.99,Food - Dairy,Dairy Spreads,2022-06-01 18:27:38
+770,Mini Indoor Hydroponic Garden,Grow herbs indoors with this easy-to-use hydroponic garden system.,59.99,Garden,Indoor Gardening Supplies,2022-05-02 19:38:22
+771,Sooji (Semolina),"Fine semolina flour, perfect for pasta and desserts.",1.99,Food - Baking,Baking Ingredients,2022-09-18 15:06:14
+772,Customizable Wall Calendar,Personalize your calendar with photos and special dates.,24.99,Office,Office Supplies,2023-01-31 22:59:24
+773,Coconut Chia Seed Pudding,"Ready-to-eat chia seed pudding made with coconut milk, perfect for breakfast or dessert.",2.99,Food - Snacks,Healthy Snacks,2023-03-29 04:24:56
+774,Handheld Vacuum,Cordless handheld vacuum for quick cleanups.,79.99,Home Appliances,Cleaning Appliances,2024-11-07 01:01:42
+775,Sunglasses Case,Hard-shell case for protecting sunglasses.,15.99,Accessories,Eyewear,2022-03-03 22:12:29
+776,Wooden Toy Train Set,Classic wooden train set for imaginative play.,29.99,Toys,Educational Toys,2024-11-27 20:52:57
+777,Cranberry Citrus Sauce,"A tangy sauce made with cranberries and citrus zest, perfect for turkey and chicken dishes.",3.99,Food - Condiments,Fruit Sauces,2024-08-20 21:01:28
+778,Weighted Blanket for Adults,A calming blanket that provides gentle pressure for relaxation.,59.99,Health,Sleep & Relaxation,2022-03-30 15:50:56
+779,Stick Vacuums Cleaner,Cordless vacuum cleaner for quick clean-ups.,129.99,Home Appliances,Floor Care Appliances,2022-05-09 18:31:38
+780,Elderberry Syrup,Natural elderberry syrup to boost immunity.,11.99,Food - Supplements,Supplements,2022-02-03 21:20:33
+781,Peach Yogurt,Creamy peach-flavored yogurt with real fruit.,1.29,Food - Dairy,Yogurt,2024-10-28 08:12:08
+782,Cotton Tote Bag Set,Reusable tote bags for shopping and eco-friendly living.,29.99,Accessories,Bags,2024-09-13 16:07:40
+783,Inspirational Wall Art,Quote wall art to inspire and motivate.,24.99,Home,Decorative Wall Art & Accessories,2022-04-28 06:25:23
+784,High-Quality Yoga Block,Foam yoga block for enhancing poses and stability.,12.99,Fitness,Yoga Equipment,2022-12-21 09:34:52
+785,Smart Doorbell,Wi-Fi enabled doorbell with HD camera and two-way audio.,119.99,Smart Home,Home Security,2024-08-13 00:10:19
+786,Athletic Compression Tights,High-performance compression tights designed for optimal support and comfort.,39.99,Clothing - Activewear,Sports Apparel,2024-03-11 18:47:39
+787,Garden Vegetable Chips,"Crispy chips made from assorted garden vegetables, lightly salted.",3.49,Food - Snacks,Vegetable Snacks,2022-02-11 21:35:19
+788,Veggie Burger Patties,Delicious veggie burger patties for grilling or frying.,5.99,Food - Meat Substitutes,Plant-Based Proteins,2023-03-26 15:47:57
+789,Lightweight Rain Jacket,"Water-resistant jacket ideal for outdoor activities, featuring a packable design.",79.99,Clothing - Outerwear,Outerwear,2023-05-28 09:54:55
+790,Honey,"Pure and natural honey, great for sweetening.",5.49,Food - Condiments,Natural Sweeteners,2024-01-06 00:49:43
+791,Homestyle Chicken Noodle Soup,Classic chicken noodle soup with tender chicken and vegetables.,2.99,Food - Canned Goods,Soups & Broths,2024-04-02 13:36:49
+792,Caribbean Jerk Marinade,A spicy marinade perfect for chicken and fish.,3.79,Food - Marinades,Marinades,2022-11-22 01:51:05
+793,Infrared Space Heater,Energy-efficient infrared heater for home use.,99.99,Home Appliances,Heating Appliances,2024-01-03 11:06:26
+794,High-Low Hem Tee,"Trendy high-low tee with a relaxed fit, ideal for weekends.",22.99,Clothing - Tops,T-Shirts,2024-02-12 11:18:29
+795,Foldable Electric Scooter,Compact electric scooter for commuting and short trips.,349.99,Outdoor,Outdoor Accessories,2023-12-17 14:18:26
+796,Car Escape Tool,Multi-functional tool for emergency situations in the car.,12.99,Automotive,Safety and Emergency Supplies,2023-05-28 17:47:49
+797,Strawberry Banana Smoothie Pack,Frozen smoothie pack with strawberries and bananas.,4.99,Food - Frozen,Frozen Snacks,2022-02-02 04:26:36
+798,Vegetable Potstickers,"Delicious vegetable dumplings, perfect for steaming or frying.",5.99,Food - Frozen Food,Frozen Meals,2024-04-18 18:03:21
+799,Multifunctional Pocket Tool,Compact pocket tool with various built-in functions.,19.99,Tools,Hand Tools,2022-02-05 01:34:02
+800,Cold Brew Coffee Concentrate,"Rich and smooth cold brew coffee concentrate, just add water or milk.",7.99,Food - Beverages,Coffee,2024-11-16 13:08:47
+801,Wall-Mounted Organizer,Practical organizer for keeping your home tidy and clutter-free.,34.99,Home,Home Organization,2024-07-22 00:22:01
+802,Raspberry Lemonade Mix,"A refreshing drink mix that combines sweet raspberries and tart lemons, perfect for summer.",3.99,Food - Beverages,Drink Mixes,2022-02-11 17:28:38
+803,Lightweight Rain Jacket,"Water-resistant jacket ideal for outdoor activities, featuring a packable design.",79.99,Clothing - Outerwear,Outerwear,2022-08-19 20:59:11
+804,Lentil Soup,"Flavorful lentil soup, perfect for a quick meal.",2.49,Food - Canned Goods,Soups & Broths,2024-09-09 14:47:50
+805,Memory Foam Pillow,Ergonomic memory foam pillow for better sleep.,39.99,Home,Bedding & Linens,2024-11-24 01:51:15
+806,Kettle Corn Popcorn,"Sweet and salty kettle corn, perfect for snacking.",2.99,Food - Snacks,Savory Snacks,2022-04-29 05:54:52
+807,Pet Training Pads,Absorbent training pads for puppies and kittens.,24.99,Pets,Training Supplies,2022-01-20 08:56:47
+808,Organic Tomato Ketchup,"Classic ketchup made from organic tomatoes, no added sugar.",3.49,Food - Condiments,Natural Sauces,2023-10-22 20:07:07
+809,Kids' Learning Tablet,Educational tablet designed for preschool-age children.,129.99,Electronics,Tablets for Kids,2024-12-24 00:47:54
+810,Coconut Cashew Yogurt,"Creamy yogurt made with coconut and cashews, dairy-free.",1.99,Food - Dairy Alternatives,Plant-Based Yogurt,2023-08-01 22:36:49
+811,Portable Air Compressor,Compact air compressor for inflating tires and sports equipment.,44.99,Automotive,Automotive Tools,2024-04-05 12:37:19
+812,Maple Pecan Oatmeal Cookies,Soft oatmeal cookies with maple and pecans.,3.99,Food - Bakery,Cookies,2023-04-09 12:31:33
+813,Eco-Friendly Stainless Steel Straws,Reusable straws that come with a cleaning brush.,12.99,Kitchen,Kitchen Accessories,2023-06-25 00:21:28
+814,Honey Mustard Dip,Sweet and tangy honey mustard dip for snacks.,3.29,Food - Condiments,Dips & Spreads,2023-11-15 16:25:00
+815,Freestanding Wine Rack,Stylish wine rack to store and display bottles.,79.99,Home,Home Organization,2024-01-05 12:11:12
+816,Pet Hair Vacuum Cleaner Attachment,Specialized attachment for removing pet hair from surfaces.,14.99,Pets,Grooming Supplies,2024-10-02 07:47:56
+817,Maxi Wrap Dress,A flowy maxi dress perfect for both casual and semi-formal occasions.,49.99,Clothing - Dresses,Casual Dresses,2022-10-31 03:09:59
+818,Italian Breadsticks,Crispy breadsticks seasoned with herbs and garlic.,2.49,Food - Bakery,Savory Snacks,2024-06-19 04:38:57
+819,Kids Tablet,Durable tablet designed for kids with parental controls.,129.99,Electronics,Tablets for Kids,2022-06-26 01:10:04
+820,Basil Lemonade,Refreshing basil-infused lemonade for a cool drink.,2.99,Food - Beverages,Herbal Beverages,2023-04-06 02:43:17
+821,Rustic Italian Bread,"Freshly baked rustic bread, perfect for sandwiches or dipping in olive oil.",3.59,Food - Bakery,Breads,2022-05-07 13:13:16
+822,Avocado Oil,"A healthy oil extracted from avocados, ideal for frying and salads.",8.49,Food - Oils,Oils,2023-06-16 02:06:21
+823,Chocolate Almond Milk,Rich and creamy almond milk with a hint of chocolate.,2.79,Food - Dairy Alternatives,Plant-Based Beverages,2022-04-17 06:53:20
+824,Mini Electric Kettle,Quick boiling kettle for small kitchens and dorms.,29.99,Kitchen,Small Appliances,2024-07-10 09:21:58
+825,Toilet Paper (12 rolls),Soft and strong toilet paper for everyday use.,8.99,Food - Household,Household Supplies,2024-03-13 01:06:56
+826,Chili Lime Corn Chips,Crunchy corn chips flavored with chili and lime for a zesty kick.,2.79,Food - Snacks,Savory Snacks,2023-02-06 03:42:58
+827,Kids' Crafting Station,Complete station with supplies for kids' art projects.,49.99,Toys,Creative Arts & Crafts,2022-09-09 00:24:06
+828,Beef Stew Meat,Tender beef chunks for slow-cooked stews.,5.99,Food - Meat,Red Meat,2024-02-19 11:06:33
+829,Kids' Art Supplies Kit,"Complete kit with crayons, markers, and paper for young artists.",29.99,Toys,Creative Arts & Crafts,2022-01-17 09:56:36
+830,Elderberry Syrup,Natural elderberry syrup to boost immunity.,11.99,Food - Supplements,Supplements,2024-01-16 10:13:45
+831,Smashed Avocado with Lime,"A creamy blend of avocados and lime juice, great for spreads or dips.",2.49,Food - Condiments,Guacamole,2024-01-24 09:46:10
+832,Mediterranean Chickpea Bowl,"Chickpeas served with olives, feta, and hummus, a healthy meal.",6.49,Food - Prepared Foods,Plant-Based Meals,2023-07-27 09:54:35
+833,Organic Coconut Sugar,"A natural sweetener made from coconut sap, a healthier alternative to sugar.",4.19,Food - Baking Goods,Baking Ingredients,2024-12-01 13:12:17
+834,Pumpkin Spice Latte Mix,Instant mix for delicious pumpkin spice lattes at home.,3.29,Food - Beverages,Tea & Coffee Mixes,2023-03-26 14:44:10
+835,Coconut Cream Pie Mix,"Creamy, sweet pie mix to make the perfect coconut cream pie.",4.99,Food - Baking,Mixes,2023-04-29 10:34:18
+836,Safety First Aid Kit,Comprehensive first aid kit for home or travel emergencies.,29.99,Health,Emergency Preparedness & First Aid,2024-02-19 20:57:17
+837,Chili Powder,Spicy chili powder to add heat to dishes.,2.09,Food - Spices,Seasoning Blends,2022-02-23 09:47:03
+838,Cinnamon Sugar Mix,Sweet mixture of cinnamon and sugar for sprinkling.,1.49,Food - Baking,Baking Ingredients,2022-12-18 10:41:38
+839,Home Delivery Food Journal,Track your meals and nutrition with this handy food journal.,14.99,Health,Nutrition & Fitness,2022-01-31 13:15:50
+840,Smartphone Tripod with Bluetooth Remote,Tripod with wireless remote for effortless photo-taking.,29.99,Photography,Smartphone Accessories,2024-07-04 03:58:46
+841,Maple Syrup,Pure maple syrup for pancakes and more.,6.99,Food - Condiments,Syrups,2023-07-06 02:44:56
+842,Nutty Quinoa Salad,"A delicious salad with quinoa, nuts, and cranberries.",4.99,Food - Salads,Grain Salads,2024-02-28 20:34:11
+843,Wooden Kitchen Utensil Set,Eco-friendly utensil set made from natural wood.,19.99,Kitchen,Kitchen Gadgets,2022-08-04 14:17:48
+844,Travel Beach Blanket,Sand-resistant and compact for outdoor and beach use.,29.99,Outdoor,Outdoor Accessories,2023-12-09 09:17:46
+845,Wooden Children's Play Kitchen,Interactive kitchen set for imaginative play.,129.99,Toys,Pretend Play Toys,2022-12-12 14:07:40
+846,Lemon Herb Chicken,Marinated chicken grilled with lemon and herbs.,7.49,Food - Meat,Marinated Poultry,2022-05-27 11:58:14
+847,Drone,Beginner-friendly drone with HD camera.,249.99,Electronics,Drones & Accessories,2024-08-28 19:03:39
+848,Coconut Bowls Set,Handmade eco-friendly bowls made from real coconuts.,22.99,Kitchen,Dinnerware,2024-03-31 01:39:27
+849,Digital Kitchen Timer,Easy-to-read digital kitchen timer with alarms.,14.99,Kitchen,Cooking Tools & Utensils,2024-04-08 16:34:57
+850,Training Soccer Ball,Durable training soccer ball for practice.,19.99,Sports,Soccer,2023-02-15 14:45:33
+851,Oatmeal Raisin Cookies,Delicious cookies packed with oats and raisins.,3.49,Food - Baked Goods,Cookies,2022-06-16 04:57:34
+852,Pet Safety Harness,Comfortable harness designed to keep pets safe in the car.,24.99,Pets,Pet Safety Gear,2023-01-03 03:43:48
+853,Adjustable Window Blind,Customizable window cover for light control and privacy.,49.99,Home,Home Decor,2022-12-01 08:25:46
+854,Tomato Basil Pasta Sauce,Rich and flavorful pasta sauce made with ripe tomatoes and basil.,3.99,Food - Sauces,Pasta Sauces,2023-11-04 16:15:23
+855,Eco-Friendly Disposable Plates,Compostable plates suitable for various occasions.,22.99,Kitchen,Sustainable Tableware,2024-05-03 16:14:42
+856,Silicone Wine Glasses,Durable and shatterproof silicone glasses for outdoor use.,22.99,Outdoor,Outdoor Accessories,2023-04-17 02:08:22
+857,Wild Rice Pilaf,"A mix of wild rice with herbs and spices, ready to serve.",3.79,Food - Grains,Rice Dishes,2023-10-20 07:09:12
+858,Beef Taco Skillet,A convenient meal kit for making a delicious beef taco skillet at home.,8.49,Food - Meal Kits,Mexican Cuisine Meal Kits,2023-02-11 19:21:50
+859,Ultra-Thin Laptop Sleeve,Sleek and protective sleeve for laptops and tablets.,19.99,Accessories,Laptop Accessories,2024-02-07 17:56:15
+860,Beef Stew Meat,Tender beef chunks for slow-cooked stews.,5.99,Food - Meat,Red Meat,2023-11-13 14:46:19
+861,Canned Sardines,Savory sardines packed in olive oil.,3.29,Food - Seafood,Canned Seafood,2022-02-15 16:28:05
+862,Chocolate Chip Cliff Bars,Nutritious energy bars packed with chocolate chips.,2.49,Food - Snacks,Healthy Snacks,2024-07-11 07:01:43
+863,Garlic & Herb Goat Cheese,"Creamy goat cheese infused with herbs and garlic, perfect for spreading on crackers.",5.49,Food - Dairy,Cheese,2023-11-26 20:17:05
+864,Sweet Potato Tots,"Crispy sweet potato bites, delicious as a side or snack.",4.29,Food - Frozen Foods,Frozen Snacks,2022-09-10 21:46:54
+865,DIY Lip Balm Kit,Craft your own lip balms with this complete kit.,22.99,Crafts,DIY Crafts,2024-07-12 02:34:30
+866,Lemon Dill Salmon,"Salmon fillets seasoned with lemon and dill, perfect for grilling.",9.99,Food - Seafood,Prepared Seafood,2022-02-09 19:16:51
+867,Sesame Oil,Nutty-scented oil for stir-fry and marinades.,3.99,Food - Oils & Vinegars,Oils,2023-12-03 14:25:08
+868,Blackberry Compote,"Sweet blackberry compote, perfect for topping desserts.",5.29,Food - Condiments,Fruit Spreads,2022-12-03 02:50:09
+869,Spicy Thai Chili Sauce,A sweet and spicy sauce for dipping or cooking.,3.29,Food - Sauces,Asian Sauces,2023-02-15 13:47:32
+870,Outdoor Fire Pit,Portable fire pit for backyard gatherings.,149.99,Outdoor,Outdoor Accessories,2023-03-29 03:41:05
+871,Pecan Nuts,"Nutty, crunchy pecans great for baking.",6.49,Food - Snacks,Nuts and Seeds,2023-09-06 04:15:38
+872,Dog Training Collar,Rechargeable training collar for effective behavior training.,39.99,Pets,Training Supplies,2022-07-05 09:39:56
+873,Chickpea Salad Deluxe,"Chickpeas mixed with fresh vegetables and herbs, a nutritious snack or salad.",4.29,Food - Produce,Prepared Salads,2022-07-22 08:03:54
+874,Vegan Caesar Dressing,"Creamy vegan dressing made with cashews, perfect for salads.",3.99,Food - Condiments,Dressing,2024-06-24 01:26:29
+875,Granola,Crunchy and flavorful mix of oats and honey.,4.79,Food - Breakfast,Breakfast Cereals,2023-01-22 20:45:17
+876,Slingback Sandals,Chic slingback sandals for a relaxed summer vibe.,29.99,Clothing - Footwear,Women's Footwear,2022-12-01 17:22:11
+877,Roasted Vegetable Medley,A mix of frozen roasted vegetables for an easy side dish.,3.99,Food - Frozen Foods,Frozen Vegetables,2022-03-20 05:04:33
+878,Chino Shorts,Classic chino shorts in a versatile color for summer adventures.,34.99,Clothing - Bottoms,Bottoms,2024-02-05 06:20:12
+879,Garlic Herb Cream Cheese,Spreadable cream cheese blended with garlic and herbs.,2.99,Food - Dairy,Cheese Spreads,2022-09-26 17:10:11
+880,Essential Oil Roller Bottles,Set of roller bottles for blending and applying essential oils.,19.99,Health,Aromatherapy & Wellness,2024-07-11 05:17:06
+881,High-Pressure Handheld Shower Head,Shower head designed for a strong spray and complete coverage.,39.99,Bathroom,Shower Accessories,2023-01-17 22:29:59
+882,Electric Kettle with Temperature Control,Electric kettle that offers precise temperature settings.,49.99,Kitchen,Coffee Equipment,2023-03-18 01:01:04
+883,Ceramic Planter Set,Set of decorative ceramic planters for indoor plants.,39.99,Home,Decorative Wall Art & Accessories,2022-12-23 03:43:28
+884,Peach & Mango Salsa,"A zesty salsa made with peaches and mangos, great for chips.",4.49,Food - Snacks,Salsas and Dips,2023-05-10 10:36:24
+885,Leather Crossbody Bag,A chic leather crossbody bag for everyday use.,89.99,Clothing - Bags,Handbags,2023-12-01 16:04:50
+886,Magnetic Screen Door,Keep bugs out while allowing fresh air in during summer.,24.99,Outdoor,Outdoor Accessories,2022-10-23 15:59:49
+887,Ground Cinnamon,Freshly ground cinnamon spice for baking or seasoning.,1.99,Food - Spices,Herbs and Spices,2023-02-15 05:07:11
+888,Children's Art Set,All-in-one art set for kids to unleash creativity.,34.99,Toys,Creative Toys,2023-11-02 15:18:01
+889,Pistachios,"Roasted pistachios, a healthy and tasty snack.",6.99,Food - Nuts,Nuts,2024-05-23 11:51:27
+890,Spinach and Feta Stuffed Chicken Breast,"Juicy chicken breast stuffed with spinach and feta cheese, seasoned to perfection.",8.99,Food - Meat,Prepared Meals,2024-07-16 22:43:21
+891,Maple Pecan Pancake Mix,"A fluffy pancake mix infused with maple and pecans, perfect for a hearty breakfast.",4.99,Food - Breakfast,Pancakes & Waffles,2022-06-03 11:24:20
+892,Chocolate Hazelnut Granola,Crunchy granola with chocolate and hazelnuts for breakfast.,4.49,Food - Cereal,Granola,2024-11-03 11:54:42
+893,Sweet Potato Mash,"Creamy mashed sweet potatoes, ready to heat and serve.",3.99,Food - Frozen Foods,Frozen Vegetables,2024-04-30 05:16:43
+894,Cinnamon Apple Sauce,Delicious apple sauce with a hint of cinnamon,2.49,Food - Canned Goods,Sauces & Condiments,2024-03-08 09:53:44
+895,Nutty Quinoa Salad,"A delicious salad with quinoa, nuts, and cranberries.",4.99,Food - Salads,Grain Salads,2024-10-05 23:40:10
+896,Strawberry Fruit Spread,Natural fruit spread bursting with real strawberry flavor.,3.59,Food - Jams & Jellies,Spreads,2023-07-18 16:47:26
+897,Chiffon Blouse,Elegant chiffon blouse perfect for work or outings.,39.99,Clothing - Shirts,Dress Shirts,2023-07-30 23:12:55
+898,Balsamic Glaze,Sweet and tangy balsamic reduction for drizzling.,4.79,Food - Condiments,Sauces,2022-07-09 23:23:05
+899,Mini Air Purifier,Battery-operated air purifier for small spaces.,49.99,Health,Health Devices,2022-02-10 00:00:27
+900,Puff Pastry,Versatile puff pastry for pies and pastries.,5.49,Food - Bakery,Pastry Products,2024-09-02 23:01:31
+901,Rechargeable Hand Warmer,Portable rechargeable warmer for cold days.,22.99,Accessories,Personal Care,2023-04-13 22:52:01
+902,Fitness Mat,Thick and durable mat for workouts and yoga.,49.99,Fitness,Fitness Accessories,2023-06-04 15:16:46
+903,Bamboo Cutting Board,Eco-friendly bamboo cutting board for food prep.,22,Kitchen,Cutting Boards & Utensils,2024-03-16 01:29:44
+904,Plant-Based Meal Prep Containers,Eco-friendly meal prep containers for healthy eating.,18.99,Kitchen,Food Storage Solutions,2022-06-20 15:56:51
+905,Oven Thermometer,High-precision oven thermometer for accurate cooking.,11.99,Kitchen,Cooking Tools & Utensils,2022-12-15 02:27:19
+906,Home Karaoke System,Complete karaoke system with microphones and speakers.,129.99,Audio,Karaoke Equipment,2022-02-25 23:32:15
+907,Organic Sweet Potatoes,"Fresh and organic sweet potatoes, ideal for roasting.",1.99,Food - Produce,Vegetables,2022-07-19 14:57:18
+908,Floral Summer Dress,Light and breezy dress perfect for summer outings with a vibrant floral pattern.,39.99,Clothing - Dresses,Casual Dresses,2022-08-15 12:51:52
+909,Folding Exercise Bike,Space-saving bike for indoor workouts.,199.99,Fitness,Bikes & Cycling Equipment,2022-02-12 18:16:47
+910,Magic Color-Changing Mug,Heat-sensitive mug that changes color when filled with hot liquid.,14.99,Kitchen,Drinkware,2022-05-20 15:00:43
+911,Cat Tree with Scratching Posts,Multi-level cat tree for play and scratching.,79.99,Pets,Cat Furniture,2024-12-25 07:02:53
+912,Pumpkin Spice Granola,Crunchy granola with pumpkin spice flavor.,4.99,Food - Breakfast,Granola/Cereal,2023-07-12 23:00:13
+913,Granulated Sugar,Fine granulated sugar for all your baking needs.,2.49,Food - Baking,Baking Ingredients,2024-01-06 20:43:35
+914,Spinach and Feta Stuffed Chicken Breast,"Juicy chicken breast stuffed with spinach and feta cheese, seasoned to perfection.",8.99,Food - Meat,Prepared Meals,2024-06-27 07:27:17
+915,Customizable Wall Calendar,Personalize your calendar with photos and special dates.,24.99,Office,Office Supplies,2024-12-28 04:11:36
+916,Almond Flour,"Gluten-free almond flour, perfect for baking.",5.99,Food - Baking,Flours & Meals,2022-03-01 23:25:13
+917,Smart Thermostat,Wi-Fi enabled thermostat for energy-saving temperature control.,149.99,Smart Home,Home Automation,2022-03-20 05:02:52
+918,Stainless Steel BBQ Grill Set,Essential tools for outdoor barbecues including tongs and spatula.,49.99,Outdoor,Grilling Accessories,2024-11-15 23:20:08
+919,Whole Grain Cereal,"Healthy whole grain cereal, great for breakfast.",3.49,Food - Breakfast,Breakfast Cereals,2022-11-09 08:20:42
+920,Watercolor Paint Set,Vibrant watercolor paints that come with brushes and palettes.,19.99,Art Supplies,Painting Supplies,2023-07-28 06:16:07
+921,Compressed Towel Tablets,"Compact towels that expand when wet, ideal for travel.",12.99,Travel,Travel Accessories,2023-10-10 16:41:53
+922,Sesame Noodles,"Chilled noodles dressed in sesame sauce, ready to eat.",5.99,Food - Grab-and-Go,Noodles,2022-07-26 06:59:14
+923,Non-Stick Grill Mat,Reusable mat that prevents food from sticking to the grill.,19.99,Outdoor,Grilling Accessories,2024-02-26 01:41:16
+924,Travel Jewelry Case,Portable case to organize and protect jewelry on trips.,24.99,Accessories,Jewelry Storage,2024-03-26 03:28:30
+925,Cushion Covers,Set of decorative cushion covers for home decor.,35,Home,Decorative Wall Art & Accessories,2022-01-21 07:17:21
+926,Pet Water Bottle,Portable water bottle for pets when traveling.,18.99,Pets,Pet Hydration Supplies,2024-12-16 11:21:13
+927,Spiralizer,Vegetable spiralizer for healthy meals.,22.99,Kitchen,Kitchen Gadgets,2023-12-18 20:50:15
+928,Pet Grooming Kit,Complete grooming kit for dogs and cats.,39.99,Pets,Grooming Supplies,2023-11-23 19:22:49
+929,Classic Slim Fit Shirt,A tailored slim fit shirt for a polished look at work.,49.99,Clothing - Shirts,Dress Shirts,2023-09-07 05:28:10
+930,Cauliflower Pizza Crust,Healthy pizza crust made from cauliflower,5.99,Food - Frozen Foods,Frozen Pizza Crusts,2022-01-15 00:02:47
+931,Apricot Jam,Sweet and tangy jam made from natural apricots.,4.29,Food - Condiments,Fruit Spreads,2022-04-24 20:48:31
+932,Personal Blender with Travel Lid,Blender designed for smoothies and shakes on the go.,34.99,Kitchen,Blenders & Juicers,2022-06-12 22:22:26
+933,Vegetarian Stuffed Peppers,"Bell peppers stuffed with rice, beans, and spices, ready to bake.",4.99,Food - Prepared Foods,Vegetarian Meals,2023-03-15 02:33:10
+934,Smart WiFi Plug,Control appliances remotely using your smartphone.,19.99,Smart Home,Smart Plugs & Outlets,2023-10-13 02:18:48
+935,Hiking Water Bottle with Filter,8oz water bottle with built-in filter for clean drinking water.,29.99,Outdoor,Outdoor Accessories,2022-02-20 11:17:36
+936,Hummus,"Creamy chickpea dip, perfect for veggies or pita.",4.29,Food - Snacks,Dips and Spreads,2022-11-05 01:33:58
+937,Garden Vegetable Soup,"A hearty soup filled with vegetables and herbs, perfect for a light meal.",3.29,Food - Canned Goods,Soups & Broths,2022-06-01 17:25:43
+938,Nutritional Yeast,A healthy vegan cheese alternative packed with nutrients and flavor.,3.59,Food - Pantry,Condiments,2024-04-20 09:02:56
+939,Weighted Jump Rope,Adjustable weighted jump rope for workouts.,15.99,Fitness,Cardio Equipment,2023-01-24 15:35:15
+940,Wireless Gaming Headset,Comfortable headset with surround sound for immersive gaming.,89.99,Gaming,Gaming Accessories,2023-03-08 11:24:34
+941,Garlic and Herb Cream Cheese,Spreadable cream cheese with garlic and herbs.,3.49,Food - Dairy,Cheese Spreads,2023-01-30 14:33:18
+942,Window Bird Feeder with Suction Cups,Clear feeder that attaches to windows for bird watching.,28.99,Outdoor,Bird Feeding Accessories,2024-11-18 00:05:30
+943,Screen Cleaning Kit,Safe cleaning solution and tools for electronics screens.,15.99,Electronics,Cleaning Supplies,2022-07-13 22:21:46
+944,Adjustable Laptop Stand,Ergonomic stand for laptops to improve posture while working.,29.99,Office,Laptop Accessories,2023-04-09 18:27:34
+945,Almond Crunch Granola Bars,Nutty granola bars for healthy snacking.,3.49,Food - Snacks,Healthy Snacks,2022-11-04 07:44:29
+946,Kale Chips,"Healthy, crunchy kale chips, a nutritious snack.",3.99,Food - Snacks,Vegetable Snacks,2024-06-05 23:02:32
+947,Chunky Knit Sweater,Cozy oversized sweater perfect for chilly days with a textured knit design.,59.99,Clothing - Tops,Sweaters,2022-12-18 11:01:44
+948,French Onion Dip,"Creamy dip made with real onions and spices, great for chips and veggies.",2.99,Food - Condiments,Dips & Spreads,2024-02-07 06:23:12
+949,Waffle Maker,Make delicious waffles with this user-friendly device.,39.99,Kitchen,Small Appliances,2022-06-22 12:36:45
+950,Black Bean Salsa,Spicy salsa made with black beans and tomatoes.,3.49,Food - Snacks,Salsas and Dips,2024-02-07 13:50:36
+951,Wireless Security System,Comprehensive camera and alert system for home security.,299.99,Home Security,Smart Security,2023-07-20 04:42:56
+952,Mango Chutney,Sweet and tangy mango chutney for a flavorful dip.,3.99,Food - Condiments,Fruit Chutneys,2022-09-12 19:33:25
+953,Organic Brown Sugar,Natural sweetener for baking and cooking.,2.49,Food - Baking,Sweeteners,2023-04-21 20:59:17
+954,Coconut Milk,Rich coconut milk for curries and desserts.,2.49,Food - Canned Goods,Coconut Products,2022-10-02 09:38:33
+955,Electric Stir Fry Pan,Large stir fry pan with non-stick surface.,49.99,Kitchen,Cooking Appliances,2022-07-12 11:55:48
+956,Paint By Numbers Kit,Relaxing paint kit with pre-printed canvas for painting.,24.99,Art Supplies,Painting Kits,2024-09-09 07:07:27
+957,Pumpkin Seeds,"Crunchy roasted pumpkin seeds, great for snacking.",2.79,Food - Snacks,Nuts and Seeds,2024-06-10 22:56:16
+958,Cranberry Almond Cookies,Delicious cookies with cranberries and almonds in every bite.,4.29,Food - Bakery,Cookies,2022-10-05 23:55:34
+959,Halloween Decoration Set,Fun decorations for Halloween to set a spooky atmosphere.,29.99,Home,Seasonal Home Decor,2023-04-18 13:54:29
+960,Cauliflower Crust Pizza,A gluten-free pizza crust made from cauliflower.,7.99,Food - Freezer,Frozen Meals,2024-03-06 11:27:54
+961,Vegan Chocolate Cake Mix,Plant-based mix for a rich chocolate cake.,4.29,Food - Baking,Mixes,2022-04-18 01:17:29
+962,Kids' Gardening Kit,Complete set designed for children to learn gardening.,24.99,Toys,Outdoor Play Toys,2024-09-04 14:02:12
+963,Tomato Basil Soup,"A classic soup combining tomatoes and basil, great with grilled cheese sandwiches.",3.49,Food - Canned Goods,Soups & Broths,2023-05-25 11:39:01
+964,Pet Water Fountain with Filtration,"Continuous stream of fresh water for pets, promoting hydration.",39.99,Pets,Pet Supplies,2024-12-24 21:21:40
+965,Creamy Coleslaw Mix,Shredded cabbage and carrots for coleslaw.,2.39,Food - Produce,Condiments,2024-02-19 21:44:12
+966,Oven-Baked Potato Chips,Light and crispy baked potato chips in assorted flavors.,2.79,Food - Snacks,Healthy Snacks,2023-07-09 16:06:40
+967,Tomato Basil Pasta Sauce,Rich and flavorful pasta sauce made with ripe tomatoes and basil.,3.99,Food - Sauces,Pasta Sauces,2022-12-23 16:26:31
+968,Travel Laundry Bag,Compact laundry bag for travel use.,9.99,Travel,Travel Accessories,2022-02-13 03:54:27
+969,Cinnamon Apple Sauce,Delicious apple sauce with a hint of cinnamon,2.49,Food - Canned Goods,Sauces & Condiments,2024-07-28 18:29:41
+970,Fitness Mat,Thick and durable mat for workouts and yoga.,49.99,Fitness,Fitness Accessories,2022-07-11 01:19:52
+971,Fitness Tracker Watch,Water-resistant activity tracker and smartwatch features.,79.99,Wearable Tech,Smartwatches,2022-08-28 04:43:15
+972,Terry Cloth Robe,"Soft and comfortable robe, perfect for lounging at home.",59.99,Clothing - Loungewear,Bathrobes,2023-07-31 10:16:32
+973,Wireless Gaming Mouse,Ergonomic mouse designed for gamers with high DPI.,39.99,Gaming,Gaming Accessories,2024-03-31 09:05:57
+974,Chicken Fajita Kit,All ingredients included for delicious chicken fajitas.,8.99,Food - Prepared Foods,Meal Kits,2023-02-10 18:33:42
+975,Stylish Wireless Earbuds,True wireless earbuds with excellent sound quality.,59.99,Audio,Wireless Audio Accessories,2022-07-15 13:28:57
+976,Wireless Gaming Headset,Comfortable headset with surround sound for immersive gaming.,89.99,Gaming,Gaming Accessories,2024-12-29 00:58:24
+977,Sweet Potato Tots,"Crispy sweet potato bites, delicious as a side or snack.",4.29,Food - Frozen Foods,Frozen Snacks,2024-10-29 05:46:29
+978,Spicy Avocado Salsa,"A zesty salsa made from ripe avocados, tomatoes, onions, and jalapeños, great for dipping or topping.",4.49,Food - Condiments,Salsas,2024-08-26 16:15:32
+979,Pineapple Coconut Bars,Refreshing dessert bars made with pineapple and coconut.,3.79,Food - Snacks,Sweet Snacks,2022-08-24 20:59:12
+980,Vegan Tacos,Frozen vegan tacos filled with plant-based protein and spices.,7.49,Food - Frozen Foods,Frozen Vegan Meals,2022-01-10 20:45:32
+981,Self-Inflating Camping Mattress,Comfortable camping mattress that inflates automatically.,49.99,Outdoor,Camping Equipment,2022-09-05 19:14:06
+982,Butternut Squash Soup,"Creamy and delicious soup made with real butternut squash, ready to heat.",3.49,Food - Soups,Vegetarian Soups,2024-09-02 21:43:16
+983,Peanut Butter Pretzel Bites,Crunchy pretzel bites filled with peanut butter,4.19,Food - Snacks,Nut-Based Snacks,2022-12-19 08:28:55
+984,Inflatable Party Cooler,Fun inflatable cooler to keep drinks cold at parties.,19.99,Outdoor,Outdoor Accessories,2023-11-28 06:16:24
+985,Strawberry Banana Smoothie Pack,Frozen smoothie pack with strawberries and bananas.,4.99,Food - Frozen,Frozen Snacks,2024-12-01 02:29:13
+986,Gluten-Free Biscuits,Fluffy biscuits made without gluten,3.79,Food - Baking,Baking Ingredients,2023-03-25 20:14:48
+987,Spinach Artichoke Dip,"A delicious creamy dip featuring spinach and artichokes, perfect for parties.",4.99,Food - Snacks,Dips and Spreads,2024-02-20 00:32:23
+988,Quinoa,"Protein-rich quinoa, a great alternative to rice.",4.49,Food - Grains,Whole Grains,2024-11-15 20:37:10
+989,Outdoor Mosquito Repellent Lantern,Lantern that repels mosquitoes while providing light.,34.99,Outdoor,Garden Supplies,2023-07-25 13:19:01
+990,Cheesy Broccoli Soup Mix,Just add water for a hearty cheese and broccoli soup in minutes.,2.99,Food - Soups,Creamy Soups,2022-02-27 12:19:01
+991,Pumpkin Puree,"Canned pumpkin puree, perfect for pies and soups.",2.99,Food - Canned Goods,Vegetable Purees,2023-06-09 13:58:30
+992,Microfiber Cleaning Cloth Set,Assorted cloths for cleaning electronics and delicate surfaces.,9.99,Home,Home Organization,2023-12-01 12:47:46
+993,Eco-Friendly Yoga Blocks,Sustainable foam blocks for yoga practice.,15.99,Fitness,Yoga Equipment,2022-10-14 13:18:53
+994,Board Game Storage,Organize your board games with this storage bin.,19.99,Toys,Game Accessories,2024-03-15 03:36:28
+995,Herbal Tea Infuser,Infuser for brewing loose-leaf herbal teas easily.,9.99,Kitchen,Coffee Equipment,2023-05-17 14:03:21
+996,Adjustable Kneeling Pad,Comfortable kneeling pad for gardening or home projects.,18.99,Garden,Gardening Accessories,2024-02-28 17:56:07
+997,Belted Trench Coat,Timeless belted trench coat for a polished look during fall.,89.99,Clothing - Outerwear,Coats,2023-10-22 14:22:59
+998,Utility Cargo Pants,Practical cargo pants with lots of pockets for functionality.,54.99,Clothing - Pants,Work Pants,2022-10-31 08:44:55
+999,Tailgating Set,Complete set for grilling and tailgating fun.,89.99,Outdoor,Outdoor Recreation,2022-01-26 08:22:08
+1000,Knitted Infinity Scarf,A warm knitted scarf to keep you cozy in winter.,29.99,Clothing - Accessories,Scarves,2022-02-23 11:19:08
